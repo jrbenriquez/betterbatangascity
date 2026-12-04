@@ -1,12 +1,12 @@
 <header class="site-header">
   <div class="container header-inner">
     <div class="logo-container">
-      <a href="{{root}}">
-        <img
-          alt="Batangas City portal"
-          class="logo-img"
-          src="{{root}}assets/images/logo/template-logo.svg"
-        />
+      <a class="site-brand" href="{{root}}">
+        <img alt="" width="44" height="44" src="{{root}}assets/images/logo/portal-mark.svg" />
+        <span
+          ><strong>Batangas City</strong
+          ><small data-i18n="redesign-unofficial">Unofficial community portal</small></span
+        >
       </a>
     </div>
 
@@ -32,6 +32,12 @@
     </div>
     <nav aria-label="Main Navigation" class="main-nav">
       <ul>
+        <li class="home-section-nav">
+          <a href="{{root}}#explore" data-i18n="redesign-explore">Explore</a>
+        </li>
+        <li class="home-section-nav">
+          <a href="{{root}}#contribute" data-i18n="redesign-contribute">Contribute</a>
+        </li>
         <li><a data-i18n="nav-home" data-nav="home" href="{{root}}">Home</a></li>
         <li class="has-dropdown">
           <a

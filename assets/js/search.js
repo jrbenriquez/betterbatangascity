@@ -517,12 +517,12 @@
     if (categories.length > 0) {
       html += `
                 <div class="search-filters">
-                    <button class="search-filter-btn ${!selectedCategory ? 'active' : ''}" data-category="">All</button>
+                    <button type="button" aria-pressed="${!selectedCategory}" class="search-filter-btn ${!selectedCategory ? 'active' : ''}" data-category="">All</button>
                     ${categories
                       .slice(0, 5)
                       .map(
                         (cat) => `
-                        <button class="search-filter-btn ${selectedCategory === cat.id ? 'active' : ''}" data-category="${cat.id}">${cat.name.split(' ')[0].replace(/,$/, '')}</button>
+                        <button type="button" aria-pressed="${selectedCategory === cat.id}" class="search-filter-btn ${selectedCategory === cat.id ? 'active' : ''}" data-category="${cat.id}">${cat.name.split(' ')[0].replace(/,$/, '')}</button>
                     `
                       )
                       .join('')}
@@ -685,6 +685,7 @@
     const services = await loadServicesData();
     const dropdown = createAutocomplete(input);
     const categories = getCategories(services);
+    const status = input.closest('form')?.querySelector('[data-search-status]');
 
     let debounceTimer;
     let selectedIndex = -1;
@@ -710,6 +711,8 @@
       if (query.length < 2) {
         const suggestions = getSuggestions(query, services);
         renderResults([], dropdown, { showSuggestions: true, suggestions, categories });
+        currentResults = [];
+        if (status) status.textContent = '';
         selectedIndex = -1;
         return;
       }
@@ -720,6 +723,10 @@
     function performSearch(query) {
       const results = searchServices(query, services, { category: currentCategory });
       currentResults = results;
+      if (status) {
+        const countLabel = window.TranslationEngine?.getTranslation('redesign-search-count');
+        status.textContent = results.length + ' ' + (countLabel || 'results');
+      }
       const suggestions = getSuggestions(query, services);
 
       renderResults(results, dropdown, {
@@ -756,11 +763,6 @@
             addRecentSearch(input.value.trim());
             item.click();
           }
-        } else if (currentResults.length > 0) {
-          e.preventDefault();
-          addRecentSearch(input.value.trim());
-          const firstResult = dropdown.querySelector('.search-result-item');
-          if (firstResult) firstResult.click();
         }
       } else if (e.key === 'Escape') {
         // Keep the native search-field clear action from reopening suggestions.
@@ -799,8 +801,11 @@
         currentCategory = filterBtn.dataset.category || null;
         dropdown
           .querySelectorAll('.search-filter-btn')
-          .forEach((btn) => btn.classList.remove('active'));
-        filterBtn.classList.add('active');
+          .forEach((btn) => {
+            const active = btn === filterBtn;
+            btn.classList.toggle('active', active);
+            btn.setAttribute('aria-pressed', String(active));
+          });
         if (input.value.trim().length >= 2) {
           performSearch(input.value.trim());
         }
@@ -838,6 +843,10 @@
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         const query = input.value.trim();
+        if (query.length >= 2) {
+          clearTimeout(debounceTimer);
+          performSearch(query);
+        }
         if (query.length >= 2 && currentResults.length > 0) {
           addRecentSearch(query);
           let url = currentResults[0].url;

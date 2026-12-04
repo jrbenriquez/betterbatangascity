@@ -4,7 +4,7 @@ const { renderHtml } = require('../render-templates');
 
 test('the shared header works at the root and in nested directories', () => {
   const home = renderHtml('<!-- include:header -->', 'index.html');
-  assert.match(home, /src="\.\/assets\/images\/logo\/template-logo.svg"/);
+  assert.match(home, /src="\.\/assets\/images\/logo\/portal-mark.svg"/);
   assert.match(home, /<a(?=[^>]*aria-current="page")(?=[^>]*data-i18n="nav-home")[^>]*>/);
   const nested = renderHtml('<!-- include:header -->', 'service-details/birth-certificate.html');
   assert.match(nested, /href="\.\.\/services\/certificates.html"/);

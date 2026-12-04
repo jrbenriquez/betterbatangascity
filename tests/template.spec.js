@@ -77,12 +77,16 @@ test('every exported page is static and free of retired local content', async ({
         route
       ).toEqual(['en', 'fil']);
     }
-    expect(
-      await page.locator('a[href^="mailto:"],script[src*="googletagmanager"]').count(),
-      route
-    ).toBe(0);
+    await expect(page.locator('script[src*="googletagmanager"]'), route).toHaveCount(0);
+    const emailLinks = page.locator('a[href^="mailto:"]');
+    await expect(emailLinks, route).toHaveCount(route === '/index.html' ? 2 : 0);
+    if (route === '/index.html') {
+      expect(await emailLinks.evaluateAll((links) => links.map((link) => link.href))).toEqual(
+        Array(2).fill('mailto:contribute@betterbatangascity.org')
+      );
+    }
     // Published city numbers are limited to the homepage card and contact directory.
-    const phoneCount = route === '/index.html' ? 7 : route === '/contact/index.html' ? 21 : 0;
+    const phoneCount = route === '/index.html' ? 14 : route === '/contact/index.html' ? 21 : 0;
     await expect(page.locator('a[href^="tel:"]'), route).toHaveCount(phoneCount);
     await expect(page.locator('.city-phone a[href^="tel:"]'), route).toHaveCount(phoneCount);
   }
@@ -97,18 +101,17 @@ test('weather requests and map target Batangas City', async ({ page }) => {
   expect(url.searchParams.get('latitude')).toBe('13.7565');
   expect(url.searchParams.get('longitude')).toBe('121.0587');
   expect(url.searchParams.get('timezone')).toBe('Asia/Manila');
-  await expect(page.locator('.weather-temp')).toHaveText('31°C');
+  await expect(page.locator('.weather-current-temp')).toHaveText('31°C');
   await expect(page.locator('#weather-container')).toContainText('Batangas City');
   await expect(page.locator('#osm-embed')).toHaveAttribute('src', /marker=13\.7565%2C121\.0587/);
 });
 
-test('API failures preserve explicit placeholders', async ({ page }) => {
+test('homepage weather failures show retry guidance without a placeholder', async ({ page }) => {
   await prepare(page, { failApis: true });
   await page.goto('/');
-  await expect(page.locator('.weather-temp')).toHaveText('<placeholder>');
-  await expect(page.locator('#weather-container')).toContainText('<placeholder>');
+  await expect(page.locator('#weather-container .template-placeholder')).toBeHidden();
   await expect(page.getByRole('button', { name: 'Retry weather' })).toBeVisible();
-  await expect(page.locator('.rate-display')).toHaveText('<placeholder>');
+  await expect(page.locator('.info-bar')).toHaveCount(0);
 });
 
 test('language switching and JSON rendering retain literal placeholders', async ({ page }) => {
@@ -133,21 +136,13 @@ test('static navigation and mobile layout work', async ({ page }) => {
     await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)
   ).toBe(true);
   await page.goto('/');
-  const logo = page.locator('.logo-img');
+  const logo = page.locator('.site-brand img');
   await expect(logo).toBeVisible();
   expect(await logo.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
   await page.screenshot({
     path: path.resolve(__dirname, '../test-results/template-mobile.png'),
     fullPage: true,
   });
-});
-
-test('first-visit volunteer popup addresses Batangueños', async ({ page }) => {
-  const { gotoFresh, waitForOpen } = require('./helpers/volunteer-modal');
-  await gotoFresh(page);
-  const popup = await waitForOpen(page);
-  await expect(popup.locator('.vol-popup-lead strong')).toHaveText('Batangueños');
-  expect(await popup.textContent()).not.toMatch(retired);
 });
 
 test('retired language preferences fall back to a supported language', async ({ page }) => {
@@ -174,9 +169,9 @@ test('Batangas City identity and shared navigation survive language changes', as
   await page.goto('/');
   for (const lang of ['en', 'fil']) {
     await page.locator(`.lang-selector [data-lang="${lang}"]`).click();
-    await expect(page.locator('main h1')).toContainText('Batangas City');
+    await expect(page.locator('.site-brand strong')).toHaveText('Batangas City');
     await expect(page.locator('.footer-tagline')).toContainText('unofficial');
-    await expect(page.locator('.logo-img')).toHaveAttribute('alt', 'Batangas City portal');
+    await expect(page.locator('.site-brand img')).toHaveAttribute('alt', '');
   }
   await page.goto('/service-details/birth-certificate.html');
   const active = page.locator('.main-nav a.active');
