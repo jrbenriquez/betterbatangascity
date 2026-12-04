@@ -46,7 +46,7 @@ function renderHtml(source, relative) {
   return content
     .replace(
       '</head>',
-      `<link rel="stylesheet" href="${prefix}assets/vendor/bootstrap-icons.css"><link rel="stylesheet" href="${prefix}assets/css/interface.css"></head>`
+      `<link rel="stylesheet" href="${prefix}assets/vendor/bootstrap-icons.css"><link rel="stylesheet" href="${prefix}assets/css/interface.css"><link rel="stylesheet" href="${prefix}assets/css/redesign.css"><link rel="preload" as="font" type="font/woff2" crossorigin href="${prefix}assets/fonts/schibsted-grotesk-latin-variable.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="${prefix}assets/fonts/atkinson-hyperlegible-next-latin-variable.woff2"></head>`
     )
     .replace(/<body\b([^>]*)>/, `<body$1 data-section="${section}">`)
     .replace('</body>', `<script defer src="${prefix}assets/js/interface.js"></script></body>`)

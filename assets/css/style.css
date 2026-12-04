@@ -1,18 +1,40 @@
 /* Template - Complete Main Stylesheet */
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/atkinson-hyperlegible-next-latin-variable.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  src: url('../fonts/schibsted-grotesk-latin-variable.woff2') format('woff2');
+  font-weight: 700 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --color-primary: #0032a0;
-  --color-primary-dark: #002170;
-  --color-secondary: #003d82;
-  --color-accent: #f77f00;
-  --color-success: #06a77d;
-  --color-danger: #d62828;
+  --batangas-green: #1e6b45;
+  --batangas-green-dark: #15522f;
+  --color-ink: #0f2a1f;
+  --color-surface: #fff;
+  --color-on-dark-muted: #d2e3d6;
+  --font-heading: 'Schibsted Grotesk', 'Atkinson Hyperlegible Next', system-ui, sans-serif;
+  --color-primary: var(--batangas-green);
+  --color-primary-dark: var(--batangas-green-dark);
+  --color-secondary: #194732;
+  --color-accent: #f5b82e;
+  --color-success: #17724b;
+  --color-danger: #9f1239;
   --color-info: #0077be;
-  --color-bg: #ffffff;
-  --color-bg-alt: #f8f9fa;
-  --color-text: #1a1a1a;
-  --color-text-light: #666666;
+  --color-bg: #f5f9f2;
+  --color-bg-alt: #edf4e9;
+  --color-text: var(--color-ink);
+  --color-text-light: #44564a;
   --color-white: #ffffff;
-  --font-main: 'Inter', sans-serif;
+  --font-main: 'Atkinson Hyperlegible Next', system-ui, sans-serif;
   --line-height-body: 1.6;
   --line-height-heading: 1.2;
   --spacing-xs: 8px;
@@ -1769,7 +1791,7 @@ body.mobile-menu-open {
   padding: var(--spacing-md);
 }
 
-.contact-card-content h3 {
+.contact-card-content h2 {
   font-size: 0.8125rem;
   font-weight: 600;
   color: var(--color-text-light);
@@ -2891,7 +2913,7 @@ h6 {
 
 @media (hover: hover) {
   .footer-social-link:hover .footer-social-icon {
-    color: #0032a0;
+    color: var(--color-primary);
   }
 }
 
@@ -10262,7 +10284,7 @@ cklist with Icons - Proper Indentation */
 .vol-popup-header {
   position: relative;
   padding: 38px 32px 30px;
-  background: linear-gradient(140deg, #0032a0 0%, #003d82 55%, #001f6b 100%);
+  background: linear-gradient(140deg, var(--color-primary) 0%, #003d82 55%, #001f6b 100%);
   text-align: center;
   overflow: hidden;
 }

@@ -1,23 +1,16 @@
 /* Shared interface rules. Keep the existing brand, spacing scale and icon family. */
-@font-face {
-  font-family: Inter;
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('../fonts/inter-latin-variable.woff2') format('woff2');
-}
 :root {
-  --color-primary: #0032a0;
-  --color-primary-dark: #002170;
-  --color-text: #1c2940;
-  --color-text-light: #526078;
-  --color-bg: #fff;
-  --color-bg-alt: #f4f7fb;
-  --color-border: #dce3ed;
+  --color-primary: var(--batangas-green);
+  --color-primary-dark: var(--batangas-green-dark);
+  --color-text: var(--color-ink);
+  --color-text-light: #44564a;
+  --color-bg: #f5f9f2;
+  --color-bg-alt: #edf4e9;
+  --color-border: #dce7d6;
   --color-input-border: #778399;
-  --color-surface-hover: #edf3ff;
-  --color-focus: #0032a0;
-  --surface-radius: 12px;
+  --color-surface-hover: #e9f4e8;
+  --color-focus: #f5b82e;
+  --surface-radius: 20px;
   --surface-shadow:
     0 0 0 1px rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.04);
   --surface-shadow-hover:
@@ -27,7 +20,7 @@ html {
   scroll-padding-block-start: 12rem;
 }
 body {
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--font-main);
   font-size: 1rem;
   line-height: 1.6;
   color: var(--color-text);
@@ -252,7 +245,7 @@ body .main-nav > ul > li > a {
   border-block-end: 3px solid transparent;
 }
 body .main-nav > ul > li > a.active {
-  background: #edf3ff;
+  background: var(--color-surface-hover);
   color: var(--color-primary);
   border-block-end-color: var(--color-primary);
 }
@@ -316,7 +309,7 @@ body .live-toggle {
   min-block-size: 32px;
 }
 body .live-toggle[aria-pressed='true'] {
-  background: #edf3ff;
+  background: var(--color-surface-hover);
   border-color: var(--color-primary);
 }
 body .breadcrumb,
@@ -335,7 +328,7 @@ body
     .gov-hero,
     .service-hero
   ) {
-  background: #edf3ff;
+  background: var(--color-surface-hover);
   background-image: none;
   color: var(--color-text);
   padding-block: 40px;
@@ -377,7 +370,7 @@ body :is(.section, .stats-section) {
 }
 body .home-hero-v2 {
   padding-block: clamp(40px, 6vw, 72px);
-  background: linear-gradient(115deg, #0032a0, #093d88);
+  background: linear-gradient(115deg, var(--color-primary), #093d88);
 }
 body .home-hero-v2-inner {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -473,7 +466,7 @@ body .home-search-tags {
 }
 body .home-search-tags a {
   font-size: 0.8125rem;
-  background: #edf3ff;
+  background: var(--color-surface-hover);
   border: 1px solid #d5e1fa;
 }
 body
@@ -537,7 +530,7 @@ body .service-category-icon {
   block-size: 44px;
   flex: 0 0 44px;
   border-radius: 10px;
-  background: #edf3ff;
+  background: var(--color-surface-hover);
   color: var(--color-primary);
 }
 body .service-category-title {
@@ -580,7 +573,7 @@ body .home-section-link {
   white-space: normal;
 }
 body .quiz-cta-section {
-  background: #edf3ff;
+  background: var(--color-surface-hover);
   background-image: none;
   padding-block: 40px;
 }
@@ -658,7 +651,7 @@ body .cmci-tab {
   background: #fff;
 }
 body .cmci-tab.active {
-  background: #edf3ff;
+  background: var(--color-surface-hover);
   color: var(--color-primary);
   border-color: var(--color-primary);
   box-shadow: inset 0 -2px 0 var(--color-primary);
@@ -715,7 +708,7 @@ body :is(th, td) {
   line-height: 1.6;
 }
 body th {
-  background: #edf3ff;
+  background: var(--color-surface-hover);
   color: #233d69;
   font-size: 0.8125rem;
   font-weight: 600;
@@ -743,7 +736,7 @@ body .faq-question {
 }
 body .faq-question[aria-expanded='true'] {
   color: var(--color-primary);
-  background: #edf3ff;
+  background: var(--color-surface-hover);
 }
 body summary {
   min-block-size: 44px;
@@ -772,14 +765,14 @@ body .footer-main-new {
 body .footer-tagline,
 body .footer-links-new a,
 body .footer-copyright,
-body .footer-column h4 {
+body .footer-column h2 {
   color: #c7d2e6;
 }
 body .footer-links-new a {
   display: inline-block;
   padding-block: 3px;
 }
-body .footer-column h4 {
+body .footer-column h2 {
   font-size: 0.8125rem;
   letter-spacing: 0.05em;
 }
@@ -1027,7 +1020,7 @@ body :is(.animate-on-scroll, .stats-section, .sre-section, .timeline-item) {
   }
 }
 body[data-section='admin'] {
-  --primary: #0032a0;
+  --primary: var(--color-primary);
   --border: #778399;
   --muted: #526078;
 }
@@ -1182,7 +1175,7 @@ body .leg-tab-btn.active .template-placeholder {
   background: #edf1f7;
 }
 body .leg-tab-btn.active {
-  box-shadow: inset 0 -3px 0 #002170;
+  box-shadow: inset 0 -3px 0 var(--color-primary-dark);
 }
 body .footer-cost {
   display: flex;
@@ -1210,7 +1203,7 @@ body .home-service-card--all .home-service-arrow {
   color: var(--color-primary);
 }
 body .home-service-card--all .home-service-icon {
-  background: #edf3ff;
+  background: var(--color-surface-hover);
   color: var(--color-primary);
 }
 body
@@ -1237,7 +1230,7 @@ body .hivcare-cta-btn:active {
 @media (hover: hover) {
   body .hivcare-cta-btn:hover {
     color: var(--color-primary);
-    background: #edf3ff;
+    background: var(--color-surface-hover);
   }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -1319,7 +1312,7 @@ body a[aria-disabled='true']:active {
 .city-phone > div {
   min-width: 0;
 }
-.city-phone h3 {
+.city-phone-label {
   margin: 0 0 8px;
   font-size: 0.875rem;
   line-height: 1.5;

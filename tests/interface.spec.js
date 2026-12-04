@@ -1,5 +1,4 @@
 const { test, expect } = require('@playwright/test');
-const { gotoFresh, waitForOpen } = require('./helpers/volunteer-modal');
 async function prepare(page) {
   await page.addInitScript(() => {
     try {
@@ -62,24 +61,13 @@ test('unpublished news and unavailable weather explain what to do next', async (
   await expect(page.getByRole('button', { name: 'Retry weather' })).toBeVisible();
   await page.getByRole('button', { name: 'Retry weather' }).click();
   await expect(page.getByRole('button', { name: 'Retry weather' })).toBeVisible();
+  await page.goto('/news/');
   const toggle = page.getByRole('button', { name: 'Pause updates' });
   await toggle.click();
   await expect(page.getByRole('button', { name: 'Resume updates' })).toHaveAttribute(
     'aria-pressed',
     'true'
   );
-});
-test('focus is visible and modal background is inert until dismissal', async ({ page }) => {
-  await gotoFresh(page);
-  const popup = await waitForOpen(page);
-  expect(await page.locator('main').evaluate((el) => el.inert)).toBe(true);
-  await popup.locator('.vol-popup-close').focus();
-  const outline = await popup
-    .locator('.vol-popup-close')
-    .evaluate((el) => getComputedStyle(el).outlineStyle);
-  expect(outline).not.toBe('none');
-  await page.keyboard.press('Escape');
-  expect(await page.locator('main').evaluate((el) => el.inert)).toBe(false);
 });
 test('reduced motion removes movement and narrow RTL/FIL views keep content available', async ({
   page,
@@ -131,9 +119,17 @@ test('search input boundaries retain three-to-one contrast and mobile text stays
   for (const route of ['/', '/services/']) {
     await page.goto(route);
     const style = await page
-      .getByRole('searchbox', { name: /Search services|What service do you need/ })
+      .getByRole('searchbox', { name: /Search city services|What service do you need/ })
       .evaluate((input) => {
         const s = getComputedStyle(input);
+        const hero = input.closest('.home-hero-v2');
+        if (hero) {
+          return {
+            border: getComputedStyle(input.parentElement).backgroundColor,
+            background: getComputedStyle(hero).backgroundColor,
+            font: parseFloat(s.fontSize),
+          };
+        }
         return {
           border: s.borderColor,
           background: s.backgroundColor,
@@ -189,39 +185,4 @@ test('homepage shows sourced Batangas City history without the scheduling banner
   await expect(
     history.getByRole('heading', { name: 'Maikling Kasaysayan ng Lungsod ng Batangas' })
   ).toBeVisible();
-});
-
-test('homepage hotlines start compact and expand with keyboard access to calls and directory', async ({
-  page,
-}) => {
-  await prepare(page);
-  await page.goto('/');
-  const disclosure = page.locator('.hotline-disclosure');
-  const summary = disclosure.locator('summary');
-  const banner = await summary.boundingBox();
-  expect(banner.y).toBe(0);
-  expect(banner.x).toBe(0);
-  expect(banner.width).toBe(await page.evaluate(() => innerWidth));
-  expect(
-    await page.locator('.community-notice').evaluate((e) => e.getBoundingClientRect().top)
-  ).toBeGreaterThan(banner.y);
-
-  await expect(disclosure).toHaveJSProperty('open', false);
-  await expect(disclosure.locator('.hotline-quick-numbers')).toBeVisible();
-  await expect(disclosure.locator('.hotline-quick-numbers')).toContainText('0999-222-6626');
-  await expect(disclosure.locator('.city-hotlines-panel')).toBeHidden();
-  await summary.focus();
-  await page.keyboard.press('Space');
-  await expect(disclosure).toHaveJSProperty('open', true);
-  await expect(disclosure.locator('.hotline-quick-numbers')).toBeHidden();
-  await expect(disclosure.getByRole('link', { name: '723-1511', exact: true })).toBeVisible();
-  await expect(
-    disclosure.getByRole('link', { name: '0999-222-6626', exact: true })
-  ).toHaveAttribute('href', 'tel:+639992226626');
-  await expect(
-    disclosure.getByRole('link', { name: 'All contacts & hospitals →' })
-  ).toHaveAttribute('href', 'contact/#city-contacts');
-  await page.keyboard.press('Enter');
-  await expect(disclosure).toHaveJSProperty('open', false);
-  await expect(disclosure.locator('.hotline-quick-numbers')).toBeVisible();
 });

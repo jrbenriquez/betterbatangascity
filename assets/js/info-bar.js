@@ -124,7 +124,14 @@
     }
   }
   function init() {
-    if (!config || !document.querySelector('.info-bar')) return;
+    if (!config) return;
+    if (!document.querySelector('.info-bar')) {
+      if (document.getElementById('weather-container')) {
+        weather();
+        setInterval(weather, 30 * 60 * 1000);
+      }
+      return;
+    }
     clock();
     setInterval(() => {
       if (!paused) clock();
