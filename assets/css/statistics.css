@@ -1263,3 +1263,53 @@
     grid-template-columns: 1fr;
   }
 }
+
+.stats-metrics .metric-card {
+  scroll-margin-top: 9rem;
+}
+
+.stats-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-bg);
+}
+
+.stats-data-table caption {
+  margin-bottom: 0.75rem;
+  color: var(--color-text);
+  font-weight: 600;
+  text-align: left;
+}
+
+.stats-data-table th,
+.stats-data-table td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.stats-data-table th:last-child,
+.stats-data-table td:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.stats-data-table tbody th {
+  font-weight: 400;
+}
+
+.stats-table-details {
+  margin-top: 1rem;
+}
+
+.stats-table-details summary {
+  padding: 0.5rem 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.stats-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}

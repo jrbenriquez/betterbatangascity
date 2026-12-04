@@ -8,7 +8,6 @@
       content="Batangas City statistics and data. View CMCI Competitive Index rankings, population demographics, economic dynamism, government efficiency, infrastructure, and barangay data visualizations."
       name="description"
     />
-    <meta content="&lt;placeholder&gt;" name="author" />
     <meta
       content="Batangas City statistics, CMCI competitive index, population data, demographics, economic dynamism, government efficiency, infrastructure, resiliency, innovation, Batangas data, barangay population, LGU Batangas City data"
       name="keywords"
@@ -17,7 +16,7 @@
     <link rel="canonical" href="https://betterbatangascity.org/statistics/" />
     <meta content="website" property="og:type" />
     <meta content="https://betterbatangascity.org/statistics/" property="og:url" />
-    <meta content="city Statistics &amp; Data | Batangas City" property="og:title" />
+    <meta content="Statistics &amp; Data | Batangas City" property="og:title" />
     <meta
       content="city statistics and data for Batangas City. View population demographics, economic indicators, barangay data, and community statistics from LGU Batangas City."
       property="og:description"
@@ -28,7 +27,7 @@
     <meta content="Batangas City" property="og:site_name" />
     <meta content="summary_large_image" name="twitter:card" />
     <meta content="#1a5f2a" name="theme-color" />
-    <title>city Statistics &amp; Data | Batangas City</title>
+    <title>Statistics &amp; Data | Batangas City</title>
     <link href="../assets/images/logo/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/images/logo/favicon.svg" rel="apple-touch-icon" />
     <link href="../assets/css/style.css" rel="stylesheet" />
@@ -57,9 +56,9 @@
           <div class="stats-hero-content">
             <span class="stats-hero-badge"
               ><i class="bi bi-bar-chart-fill"></i>
-              <span data-i18n="stats-municipal-data">Municipal Data</span></span
+              <span data-i18n="city-stats-badge">City Data</span></span
             >
-            <h1 data-i18n="stats-title">Municipal Statistics</h1>
+            <h1 data-i18n="city-stats-title">Batangas City Statistics</h1>
             <p data-i18n="content-ec8c2ef4f7">Data and statistics about Batangas City</p>
           </div>
         </div>
@@ -67,461 +66,698 @@
       <section class="stats-metrics">
         <div class="container">
           <div class="metrics-grid">
-            <div class="metric-card animate-on-scroll" data-delay="0">
-              <div class="metric-icon"><i class="bi bi-people-fill"></i></div>
-              <div class="metric-value">&lt;placeholder&gt;</div>
-              <div class="metric-label">Population</div>
-              <div class="metric-source">&lt;placeholder&gt;</div>
+            <div class="metric-card" id="stat-population">
+              <div class="metric-icon"><i class="bi bi-people-fill" aria-hidden="true"></i></div>
+              <div class="metric-value">358,267</div>
+              <h2 class="metric-label" data-i18n="city-stats-population">Population</h2>
+              <div class="metric-source">
+                <div data-i18n="city-stats-population-date">July 1, 2024</div>
+                <a
+                  href="https://rsso04a.psa.gov.ph/content/highlights-2024-census-population-popcen-batangas-province"
+                  >PSA · 2024 Census of Population</a
+                >
+              </div>
             </div>
-            <div class="metric-card animate-on-scroll" data-delay="100">
-              <div class="metric-icon"><i class="bi bi-geo-alt-fill"></i></div>
-              <div class="metric-value">&lt;placeholder&gt;</div>
-              <div class="metric-label">Barangays</div>
-              <div class="metric-source">Administrative Units</div>
+            <div class="metric-card" id="stat-barangays">
+              <div class="metric-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></div>
+              <div class="metric-value">105</div>
+              <h2 class="metric-label" data-i18n="city-stats-barangays">Barangays</h2>
+              <div class="metric-source">
+                <div data-i18n="city-stats-barangays-date">July 31, 2025</div>
+                <a href="https://psa.gov.ph/classification/psgc/barangays/0401005000?vcode=100"
+                  >PSA · Philippine Standard Geographic Code</a
+                >
+              </div>
             </div>
-            <div class="metric-card animate-on-scroll" data-delay="200">
-              <div class="metric-icon"><i class="bi bi-rulers"></i></div>
-              <div class="metric-value">&lt;placeholder&gt;</div>
-              <div class="metric-label">Land Area (km²)</div>
-              <div class="metric-source">Total Municipal Area</div>
+            <div class="metric-card" id="stat-area">
+              <div class="metric-icon"><i class="bi bi-rulers" aria-hidden="true"></i></div>
+              <div class="metric-value">282.96 km²</div>
+              <h2 class="metric-label" data-i18n="city-stats-area">Land Area</h2>
+              <div class="metric-source">
+                <div data-i18n="city-stats-area-date">December 2013 cadastral survey</div>
+                <a href="https://psa.gov.ph/system/files/psy/2025%20PSY%20Final_signed.pdf#page=44"
+                  >PSA · 2025 Philippine Statistical Yearbook, Table 1.3 (DENR–LMB cadastral
+                  survey)</a
+                >
+              </div>
             </div>
-            <div class="metric-card animate-on-scroll" data-delay="300">
-              <div class="metric-icon"><i class="bi bi-award-fill"></i></div>
-              <div class="metric-value">&lt;placeholder&gt;</div>
-              <div class="metric-label">Income Class</div>
-              <div class="metric-source">Municipality Classification</div>
+            <div class="metric-card" id="stat-income">
+              <div class="metric-icon"><i class="bi bi-award-fill" aria-hidden="true"></i></div>
+              <div class="metric-value" data-i18n="city-stats-income-value">1st class</div>
+              <h2 class="metric-label" data-i18n="city-stats-income">City Income Class</h2>
+              <div class="metric-source">
+                <div data-i18n="city-stats-income-date">July 31, 2025</div>
+                <a href="https://psa.gov.ph/classification/psgc/barangays/0401005000?vcode=100"
+                  >PSA · Philippine Standard Geographic Code</a
+                >
+              </div>
             </div>
           </div>
         </div>
       </section>
-      <section class="stats-section stats-finance animate-on-scroll">
+
+      <section class="stats-section">
         <div class="container">
           <div class="section-header-minimal">
-            <span class="section-tag"
-              ><i class="bi bi-cash-stack"></i> <span data-i18n="stats-finance">Finance</span></span
-            >
-            <h2 data-i18n="stats-municipal-income">Municipal Income</h2>
-            <p data-i18n="content-9173166403">&lt;placeholder&gt;</p>
+            <h2 data-i18n="city-stats-trends">Population Trends</h2>
           </div>
-          <div class="finance-grid">
-            <div class="finance-card finance-card-primary">
-              <div class="finance-card-header">
-                <i class="bi bi-graph-up-arrow"></i>
-                <span data-i18n="stats-annual-income">Annual Income</span>
-              </div>
-              <div class="finance-card-value">&lt;placeholder&gt;</div>
-              <div class="finance-card-detail">&lt;placeholder&gt;</div>
-            </div>
-            <div class="finance-card">
-              <div class="finance-card-header">
-                <i class="bi bi-bank"></i>
-                <span data-i18n="stats-ira-share">IRA Share</span>
-              </div>
-              <div class="finance-card-value">&lt;placeholder&gt;</div>
-              <div class="finance-card-detail">Internal Revenue Allotment</div>
-            </div>
-            <div class="finance-card">
-              <div class="finance-card-header">
-                <i class="bi bi-pie-chart-fill"></i>
-                <span data-i18n="stats-ira-dependency">IRA Dependency</span>
-              </div>
-              <div class="finance-card-value">&lt;placeholder&gt;</div>
-              <div class="finance-card-detail">National Tax Share</div>
-            </div>
-          </div>
-          <div class="income-breakdown animate-on-scroll">
-            <h4 data-i18n="stats-income-composition">Income Composition</h4>
-            <div class="breakdown-bar">
-              <div class="breakdown-segment breakdown-ira breakdown-initial">
-                <span class="breakdown-label" data-i18n="content-02936eeb04"
-                  >&lt;placeholder&gt;</span
-                >
-              </div>
-              <div class="breakdown-segment breakdown-local breakdown-initial">
-                <span class="breakdown-label" data-i18n="content-c404354d8d"
-                  >&lt;placeholder&gt;</span
-                >
-              </div>
-            </div>
-            <div class="breakdown-legend">
-              <div class="legend-item">
-                <span class="legend-dot legend-ira"></span>Internal Revenue Allotment
-              </div>
-              <div class="legend-item">
-                <span class="legend-dot legend-local"></span>Local Sources
-              </div>
-            </div>
-          </div>
+          <table class="stats-data-table">
+            <caption data-i18n="city-stats-trend-caption">
+              Batangas City population by census year
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="city-stats-year">Year</th>
+                <th scope="col" data-i18n="city-stats-population">Population</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">2010</th>
+                <td>305,607</td>
+              </tr>
+              <tr>
+                <th scope="row">2015</th>
+                <td>329,874</td>
+              </tr>
+              <tr>
+                <th scope="row">2020</th>
+                <td>351,437</td>
+              </tr>
+              <tr>
+                <th scope="row">2024</th>
+                <td>358,267</td>
+              </tr>
+            </tbody>
+          </table>
           <p class="data-source">
-            <i class="bi bi-info-circle"></i> Source:
-            <a
-              data-i18n="stats-bureau-of-local-government-finance-blgf"
-              href="https://blgf.gov.ph/"
-              rel="noopener noreferrer"
-              target="_blank"
-              >Bureau of Local Government Finance (BLGF)</a
-            >&lt;placeholder&gt;
-          </p>
-        </div>
-      </section>
-      <section class="stats-section stats-trends animate-on-scroll">
-        <div class="container">
-          <div class="section-header-minimal">
-            <span class="section-tag"
-              ><i class="bi bi-graph-up"></i> <span data-i18n="stats-growth">Growth</span></span
-            >
-            <h2 data-i18n="stats-population-trends">Population Trends</h2>
-            <p data-i18n="content-9b77338acb">&lt;placeholder&gt;</p>
-          </div>
-          <div class="trends-summary">
-            <div class="trend-stat">
-              <span class="trend-stat-label">&lt;placeholder&gt;</span>
-              <span class="trend-stat-value">&lt;placeholder&gt;</span>
-            </div>
-            <div class="trend-arrow"><i class="bi bi-arrow-right"></i></div>
-            <div class="trend-stat trend-stat-current">
-              <span class="trend-stat-label">&lt;placeholder&gt;</span>
-              <span class="trend-stat-value">&lt;placeholder&gt;</span>
-            </div>
-            <div class="trend-stat trend-stat-growth">
-              <span class="trend-stat-label" data-i18n="stats-growth">Growth</span>
-              <span class="trend-stat-value">&lt;placeholder&gt;</span>
-            </div>
-          </div>
-          <div class="chart-wrapper">
-            <p class="template-data-placeholder" role="status">&lt;placeholder&gt;</p>
-          </div>
-          <p class="data-source">
-            <i class="bi bi-info-circle"></i> Source:
-            <a
-              data-i18n="stats-philippine-statistics-authority-psa"
-              href="https://psa.gov.ph/"
-              rel="noopener noreferrer"
-              target="_blank"
-              >Philippine Statistics Authority (PSA)</a
+            <a href="https://psa.gov.ph/system/files/psy/2025%20PSY%20Final_signed.pdf#page=44"
+              >PSA · 2025 Philippine Statistical Yearbook, Table 1.3</a
             >
           </p>
         </div>
       </section>
-      <section class="stats-section stats-distribution animate-on-scroll">
+
+      <section class="stats-section">
         <div class="container">
           <div class="section-header-minimal">
-            <span class="section-tag"
-              ><i class="bi bi-pie-chart-fill"></i>
-              <span data-i18n="stats-distribution">Distribution</span></span
-            >
-            <h2 data-i18n="stats-population-by-barangay">Population by Barangay</h2>
-            <p data-i18n="content-e28734ccf7">&lt;placeholder&gt;</p>
+            <h2 data-i18n="city-stats-by-barangay">Population by Barangay</h2>
           </div>
-          <div class="distribution-layout">
-            <div class="distribution-chart">
-              <p class="template-data-placeholder" role="status">&lt;placeholder&gt;</p>
-            </div>
-            <div class="distribution-list">
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-7d6bde5d29">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-a91e1c052e">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-a86e8f61c2">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-d4b02ef93c">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-543e61c108">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-47c468dfbc">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-d3675ef6a6">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-bd6045b9c8">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-69f2d443f7">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-cf6165221d">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-            </div>
-          </div>
-          <details class="more-barangays">
-            <summary data-i18n="content-265b8e67e2">&lt;placeholder&gt;</summary>
-            <div class="distribution-list distribution-list-full">
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-26a8f4b003">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-68de42ad5d">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-0cb4259f5d">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-b93a249052">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-6856994d44">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-109a494f52">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-46dbcf1054">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-6a20b00e01">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-51200ed9df">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-dde74f33fc">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-3d83c01d53">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-              <div class="barangay-row">
-                <span class="rank">&lt;placeholder&gt;</span
-                ><span class="name" data-i18n="content-c0544b61c0">&lt;placeholder&gt;</span>
-                <div class="bar-wrap"><div class="bar"></div></div>
-                <span class="pop">&lt;placeholder&gt;</span>
-              </div>
-            </div>
+          <table class="stats-data-table">
+            <caption data-i18n="city-stats-barangay-top">
+              10 largest barangays by population, July 1, 2024
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="city-stats-barangay">Barangay</th>
+                <th scope="col" data-i18n="city-stats-population">Population</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Santa Rita Karsada</th>
+                <td>20,257</td>
+              </tr>
+              <tr>
+                <th scope="row">Alangilan</th>
+                <td>15,308</td>
+              </tr>
+              <tr>
+                <th scope="row">Cuta</th>
+                <td>14,130</td>
+              </tr>
+              <tr>
+                <th scope="row">Bolbok</th>
+                <td>13,260</td>
+              </tr>
+              <tr>
+                <th scope="row">Libjo</th>
+                <td>12,894</td>
+              </tr>
+              <tr>
+                <th scope="row">Santa Clara</th>
+                <td>12,648</td>
+              </tr>
+              <tr>
+                <th scope="row">Calicanto</th>
+                <td>11,010</td>
+              </tr>
+              <tr>
+                <th scope="row">Balagtas</th>
+                <td>10,996</td>
+              </tr>
+              <tr>
+                <th scope="row">Balete</th>
+                <td>10,948</td>
+              </tr>
+              <tr>
+                <th scope="row">Kumintang Ilaya</th>
+                <td>9,970</td>
+              </tr>
+            </tbody>
+          </table>
+          <details class="stats-table-details">
+            <summary data-i18n="city-stats-more-barangays">Show the remaining 95 barangays</summary>
+            <table class="stats-data-table">
+              <caption data-i18n="city-stats-barangay-rest">
+                Remaining 95 barangays by population, July 1, 2024
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="city-stats-barangay">Barangay</th>
+                  <th scope="col" data-i18n="city-stats-population">Population</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Wawa</th>
+                  <td>9,688</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sorosoro Ilaya</th>
+                  <td>9,182</td>
+                </tr>
+                <tr>
+                  <th scope="row">Kumintang Ibaba</th>
+                  <td>8,192</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tinga Labak</th>
+                  <td>7,699</td>
+                </tr>
+                <tr>
+                  <th scope="row">San Isidro</th>
+                  <td>7,593</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pallocan Kanluran</th>
+                  <td>6,760</td>
+                </tr>
+                <tr>
+                  <th scope="row">Malitam</th>
+                  <td>6,570</td>
+                </tr>
+                <tr>
+                  <th scope="row">Gulod Itaas</th>
+                  <td>6,368</td>
+                </tr>
+                <tr>
+                  <th scope="row">Dumantay</th>
+                  <td>6,315</td>
+                </tr>
+                <tr>
+                  <th scope="row">San Jose Sico</th>
+                  <td>6,054</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tabangao Ambulong</th>
+                  <td>5,648</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sampaga</th>
+                  <td>4,818</td>
+                </tr>
+                <tr>
+                  <th scope="row">Ilihan</th>
+                  <td>4,782</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pallocan Silangan</th>
+                  <td>4,593</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tulo</th>
+                  <td>4,491</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pinamucan</th>
+                  <td>4,371</td>
+                </tr>
+                <tr>
+                  <th scope="row">Simlong</th>
+                  <td>4,359</td>
+                </tr>
+                <tr>
+                  <th scope="row">Banaba Kanluran</th>
+                  <td>4,201</td>
+                </tr>
+                <tr>
+                  <th scope="row">Concepcion</th>
+                  <td>4,191</td>
+                </tr>
+                <tr>
+                  <th scope="row">Domoclay</th>
+                  <td>4,145</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sorosoro Karsada</th>
+                  <td>4,120</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mahabang Parang</th>
+                  <td>3,618</td>
+                </tr>
+                <tr>
+                  <th scope="row">Banaba Ibaba</th>
+                  <td>3,514</td>
+                </tr>
+                <tr>
+                  <th scope="row">Bukal</th>
+                  <td>3,373</td>
+                </tr>
+                <tr>
+                  <th scope="row">Dalig</th>
+                  <td>3,355</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tinga Itaas</th>
+                  <td>3,281</td>
+                </tr>
+                <tr>
+                  <th scope="row">Banaba Center</th>
+                  <td>3,003</td>
+                </tr>
+                <tr>
+                  <th scope="row">Talumpok Kanluran</th>
+                  <td>2,964</td>
+                </tr>
+                <tr>
+                  <th scope="row">Dela Paz</th>
+                  <td>2,899</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 6</th>
+                  <td>2,884</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tabangao Dao</th>
+                  <td>2,815</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sorosoro Ibaba</th>
+                  <td>2,769</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tabangao Aplaya</th>
+                  <td>2,702</td>
+                </tr>
+                <tr>
+                  <th scope="row">Santo Niño</th>
+                  <td>2,619</td>
+                </tr>
+                <tr>
+                  <th scope="row">Talahib Pandayan</th>
+                  <td>2,549</td>
+                </tr>
+                <tr>
+                  <th scope="row">Banaba Silangan</th>
+                  <td>2,527</td>
+                </tr>
+                <tr>
+                  <th scope="row">San Miguel</th>
+                  <td>2,448</td>
+                </tr>
+                <tr>
+                  <th scope="row">Gulod Labak</th>
+                  <td>2,408</td>
+                </tr>
+                <tr>
+                  <th scope="row">Conde Labak</th>
+                  <td>2,244</td>
+                </tr>
+                <tr>
+                  <th scope="row">Talumpok Silangan</th>
+                  <td>2,194</td>
+                </tr>
+                <tr>
+                  <th scope="row">Bilogo</th>
+                  <td>2,182</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mabacong</th>
+                  <td>2,129</td>
+                </tr>
+                <tr>
+                  <th scope="row">Haligue Silangan</th>
+                  <td>2,104</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sirang Lupa</th>
+                  <td>1,975</td>
+                </tr>
+                <tr>
+                  <th scope="row">San Pedro</th>
+                  <td>1,956</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mahabang Dahilig</th>
+                  <td>1,836</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pagkilatan</th>
+                  <td>1,763</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pinamucan Ibaba</th>
+                  <td>1,697</td>
+                </tr>
+                <tr>
+                  <th scope="row">Santa Rita Aplaya</th>
+                  <td>1,694</td>
+                </tr>
+                <tr>
+                  <th scope="row">Santo Domingo</th>
+                  <td>1,688</td>
+                </tr>
+                <tr>
+                  <th scope="row">Malalim</th>
+                  <td>1,424</td>
+                </tr>
+                <tr>
+                  <th scope="row">Conde Itaas</th>
+                  <td>1,359</td>
+                </tr>
+                <tr>
+                  <th scope="row">Paharang Silangan</th>
+                  <td>1,337</td>
+                </tr>
+                <tr>
+                  <th scope="row">Paharang Kanluran</th>
+                  <td>1,308</td>
+                </tr>
+                <tr>
+                  <th scope="row">Kumba</th>
+                  <td>1,259</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 24</th>
+                  <td>1,253</td>
+                </tr>
+                <tr>
+                  <th scope="row">Haligue Kanluran</th>
+                  <td>1,253</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pinamucan Silangan</th>
+                  <td>1,203</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 4</th>
+                  <td>1,188</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 12</th>
+                  <td>1,071</td>
+                </tr>
+                <tr>
+                  <th scope="row">San Agapito, Isla Verde</th>
+                  <td>1,049</td>
+                </tr>
+                <tr>
+                  <th scope="row">Maruclap</th>
+                  <td>1,032</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mahacot Kanluran</th>
+                  <td>917</td>
+                </tr>
+                <tr>
+                  <th scope="row">San Andres, Isla Verde</th>
+                  <td>913</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mahacot Silangan</th>
+                  <td>836</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 1</th>
+                  <td>742</td>
+                </tr>
+                <tr>
+                  <th scope="row">Catandala</th>
+                  <td>734</td>
+                </tr>
+                <tr>
+                  <th scope="row">Dela Paz Pulot Aplaya</th>
+                  <td>619</td>
+                </tr>
+                <tr>
+                  <th scope="row">San Agustin Kanluran, Isla Verde</th>
+                  <td>612</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 5</th>
+                  <td>587</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 7</th>
+                  <td>586</td>
+                </tr>
+                <tr>
+                  <th scope="row">San Antonio, Isla Verde</th>
+                  <td>584</td>
+                </tr>
+                <tr>
+                  <th scope="row">San Agustin Silangan, Isla Verde</th>
+                  <td>564</td>
+                </tr>
+                <tr>
+                  <th scope="row">Talahib Payapa</th>
+                  <td>557</td>
+                </tr>
+                <tr>
+                  <th scope="row">Malibayo</th>
+                  <td>525</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 13</th>
+                  <td>519</td>
+                </tr>
+                <tr>
+                  <th scope="row">Dela Paz Pulot Itaas</th>
+                  <td>512</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 2</th>
+                  <td>511</td>
+                </tr>
+                <tr>
+                  <th scope="row">Liponpon, Isla Verde</th>
+                  <td>505</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 23</th>
+                  <td>499</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 8</th>
+                  <td>459</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 19</th>
+                  <td>420</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 14</th>
+                  <td>325</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 18</th>
+                  <td>308</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 3</th>
+                  <td>286</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 21</th>
+                  <td>249</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 9</th>
+                  <td>246</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 11</th>
+                  <td>245</td>
+                </tr>
+                <tr>
+                  <th scope="row">Maapas</th>
+                  <td>244</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 10</th>
+                  <td>231</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 22</th>
+                  <td>144</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 15</th>
+                  <td>118</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 17</th>
+                  <td>103</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 16</th>
+                  <td>78</td>
+                </tr>
+                <tr>
+                  <th scope="row">Barangay 20</th>
+                  <td>2</td>
+                </tr>
+              </tbody>
+            </table>
           </details>
           <p class="data-source">
-            <i class="bi bi-info-circle"></i> Source:
-            <a
-              data-i18n="stats-philippine-statistics-authority-psa"
-              href="https://psa.gov.ph/"
-              rel="noopener noreferrer"
-              target="_blank"
-              >Philippine Statistics Authority (PSA)</a
-            >&lt;placeholder&gt;
+            <a href="https://psa.gov.ph/classification/psgc/barangays/0401005000?vcode=100"
+              >PSA · Philippine Standard Geographic Code, 2024 POPCEN barangay counts</a
+            >
           </p>
         </div>
       </section>
-      <section class="stats-section stats-economy animate-on-scroll">
+
+      <section class="stats-section">
         <div class="container">
           <div class="section-header-minimal">
-            <span class="section-tag"
-              ><i class="bi bi-briefcase-fill"></i>
-              <span data-i18n="stats-economy">Economy</span></span
-            >
-            <h2 data-i18n="stats-economic-indicators">Economic Indicators</h2>
-            <p data-i18n="stats-key-economic-data-and-business-statistics">
-              Key economic data and business statistics
-            </p>
+            <h2 data-i18n="city-stats-households">Households</h2>
           </div>
-          <div class="economy-grid">
-            <div class="economy-card">
-              <div class="economy-icon"><i class="bi bi-shop"></i></div>
-              <div class="economy-content">
-                <div class="economy-value">&lt;placeholder&gt;</div>
-                <div class="economy-label">Registered Businesses</div>
-                <div class="economy-trend"><i class="bi bi-arrow-up"></i>&lt;placeholder&gt;</div>
+          <div class="stats-figures">
+            <div class="metric-card">
+              <div class="metric-value">101,031</div>
+              <div class="metric-label" data-i18n="city-stats-household-count">
+                Households, 2024
               </div>
             </div>
-            <div class="economy-card">
-              <div class="economy-icon"><i class="bi bi-tree-fill"></i></div>
-              <div class="economy-content">
-                <div class="economy-value">&lt;placeholder&gt;</div>
-                <div class="economy-label">Agricultural Land</div>
-                <div class="economy-trend">Rice &amp; Corn Production</div>
+            <div class="metric-card">
+              <div class="metric-value">356,846</div>
+              <div class="metric-label" data-i18n="city-stats-household-pop">
+                Household population, 2024
               </div>
             </div>
-            <div class="economy-card">
-              <div class="economy-icon"><i class="bi bi-person-check-fill"></i></div>
-              <div class="economy-content">
-                <div class="economy-value">&lt;placeholder&gt;</div>
-                <div class="economy-label">Employment Rate</div>
-                <div class="economy-trend">Labor Force Participation</div>
-              </div>
-            </div>
-          </div>
-          <div class="sectors-chart animate-on-scroll">
-            <h4 data-i18n="stats-economic-sectors">Economic Sectors</h4>
-            <div class="sc-bars">
-              <div class="sc-row">
-                <div class="sc-meta">
-                  <span class="sc-dot sc-color-agri"></span>
-                  <span class="sc-name" data-i18n="stats-agriculture">Agriculture</span>
-                </div>
-                <span class="sc-pct">&lt;placeholder&gt;</span>
-                <div class="sc-track">
-                  <div class="sc-fill sc-color-agri"></div>
-                </div>
-              </div>
-              <div class="sc-row">
-                <div class="sc-meta">
-                  <span class="sc-dot sc-color-trade"></span>
-                  <span class="sc-name" data-i18n="stats-trade-amp-commerce"
-                    >Trade &amp; Commerce</span
-                  >
-                </div>
-                <span class="sc-pct">&lt;placeholder&gt;</span>
-                <div class="sc-track">
-                  <div class="sc-fill sc-color-trade"></div>
-                </div>
-              </div>
-              <div class="sc-row">
-                <div class="sc-meta">
-                  <span class="sc-dot sc-color-services"></span>
-                  <span class="sc-name" data-i18n="stats-services">Services</span>
-                </div>
-                <span class="sc-pct">&lt;placeholder&gt;</span>
-                <div class="sc-track">
-                  <div class="sc-fill sc-color-services"></div>
-                </div>
-              </div>
-              <div class="sc-row">
-                <div class="sc-meta">
-                  <span class="sc-dot sc-color-industry"></span>
-                  <span class="sc-name" data-i18n="stats-industry">Industry</span>
-                </div>
-                <span class="sc-pct">&lt;placeholder&gt;</span>
-                <div class="sc-track">
-                  <div class="sc-fill sc-color-industry"></div>
-                </div>
+            <div class="metric-card">
+              <div class="metric-value">3.5</div>
+              <div class="metric-label" data-i18n="city-stats-household-size">
+                Persons per household on average, 2024
               </div>
             </div>
           </div>
           <p class="data-source">
-            <i class="bi bi-info-circle"></i> Source:
             <a
-              data-i18n="stats-bureau-of-local-government-finance-blgf"
-              href="https://blgf.gov.ph/"
-              rel="noopener noreferrer"
-              target="_blank"
-              >Bureau of Local Government Finance (BLGF)</a
-            >&lt;placeholder&gt;
+              href="https://rsso04a.psa.gov.ph/content/household-population-number-households-and-average-household-size-batangas-city-2024-census"
+              >PSA CALABARZON · 2024 Census of Population household release</a
+            >
           </p>
         </div>
       </section>
-      <section class="stats-section stats-poverty animate-on-scroll">
+
+      <section class="stats-section">
         <div class="container">
           <div class="section-header-minimal">
-            <span class="section-tag"
-              ><i class="bi bi-graph-down-arrow"></i>
-              <span data-i18n="stats-poverty">Poverty</span></span
-            >
-            <h2 data-i18n="stats-poverty-statistics">Poverty Statistics</h2>
-            <p data-i18n="content-88dced0cce">&lt;placeholder&gt;</p>
+            <h2 data-i18n="city-stats-economy">Business Establishments</h2>
           </div>
-          <div class="poverty-comparison">
-            <div class="poverty-card poverty-card-2018">
-              <span class="poverty-year">&lt;placeholder&gt;</span>
-              <div class="poverty-rate">
-                <span class="rate-value">&lt;placeholder&gt;</span>
-                <span class="rate-symbol">%</span>
+          <div class="stats-figures">
+            <div class="metric-card">
+              <div class="metric-value">13,706</div>
+              <div class="metric-label" data-i18n="city-stats-establishments">
+                Registered establishments, 2023
               </div>
-              <div class="poverty-bar"><div class="poverty-fill"></div></div>
-              <span class="poverty-ci" data-i18n="content-a023f49a32">&lt;placeholder&gt;</span>
             </div>
-            <div class="poverty-arrow">
-              <i class="bi bi-arrow-right"></i>
-              <span class="poverty-change">&lt;placeholder&gt;</span>
-            </div>
-            <div class="poverty-card poverty-card-2021">
-              <span class="poverty-year">&lt;placeholder&gt;</span>
-              <div class="poverty-rate">
-                <span class="rate-value">&lt;placeholder&gt;</span>
-                <span class="rate-symbol">%</span>
+            <div class="metric-card">
+              <div class="metric-value">2,446</div>
+              <div class="metric-label" data-i18n="city-stats-new-businesses">
+                New establishments, 2023
               </div>
-              <div class="poverty-bar"><div class="poverty-fill"></div></div>
-              <span class="poverty-ci" data-i18n="content-99559c7425">&lt;placeholder&gt;</span>
-              <span class="poverty-badge">&lt;placeholder&gt;</span>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">11,260</div>
+              <div class="metric-label" data-i18n="city-stats-renewals">Renewals, 2023</div>
             </div>
           </div>
           <p class="data-source">
-            <i class="bi bi-info-circle"></i> Source:
-            <a
-              data-i18n="stats-philippine-statistics-authority-psa"
-              href="https://psa.gov.ph/"
-              rel="noopener noreferrer"
-              target="_blank"
-              >Philippine Statistics Authority (PSA)</a
-            >&lt;placeholder&gt;
+            <a href="https://www.batangascity.gov.ph/web/images/SEPPP/SEPPP2023.pdf#page=170"
+              >Batangas City Government · 2023 Socio-Economic Physical and Political Profile, §4.2.4
+              and Table 63</a
+            >
           </p>
         </div>
       </section>
-      <section class="stats-section stats-competitive animate-on-scroll" id="competitive-index">
+
+      <section class="stats-section">
         <div class="container">
           <div class="section-header-minimal">
-            <span class="section-tag"
-              ><i class="bi bi-trophy-fill"></i>
-              <span data-i18n="stats-competitiveness">Competitiveness</span></span
+            <h2 data-i18n="city-stats-finance">City Revenue</h2>
+          </div>
+          <div class="stats-figures">
+            <div class="metric-card">
+              <div class="metric-value">₱1,849.20 M</div>
+              <div class="metric-label" data-i18n="city-stats-revenue-2019">
+                Locally sourced revenue, FY 2019
+              </div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">₱2,020.77 M</div>
+              <div class="metric-label" data-i18n="city-stats-revenue-2020">
+                Locally sourced revenue, FY 2020
+              </div>
+            </div>
+          </div>
+          <p class="data-source">
+            <a
+              href="https://blgf.gov.ph/wp-content/uploads/2021/12/BLGF-MC-No.-031.2021-National-Top-Performing-PCM-in-Local-Revenue-Generation-for-FY2020.pdf#page=4"
+              >Bureau of Local Government Finance · Memorandum Circular 031-2021, Table 3.B</a
             >
-            <h2 data-i18n="content-87c28d983e">Batangas City Competitive Index</h2>
-            <p data-i18n="content-299ec4638d">&lt;placeholder&gt;</p>
+          </p>
+        </div>
+      </section>
+
+      <section class="stats-section">
+        <div class="container">
+          <div class="section-header-minimal">
+            <h2 data-i18n="city-stats-poverty">Poverty Estimates</h2>
+          </div>
+          <table class="stats-data-table">
+            <caption data-i18n="city-stats-poverty-caption">
+              Historical poverty incidence estimates, 2015 and 2018
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="city-stats-year">Year</th>
+                <th scope="col" data-i18n="city-stats-poverty-rate">Poverty incidence</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">2015</th>
+                <td>4.6%</td>
+              </tr>
+              <tr>
+                <th scope="row">2018</th>
+                <td>8.6%</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="data-source">
+            <a
+              href="https://rsso04a.psa.gov.ph/sites/default/files/00%202024%20RSET%20CALABARZON.pdf#page=149"
+              >PSA CALABARZON · 2024 Regional Social and Economic Trends, Table 2.21</a
+            >
+          </p>
+          <p class="data-source">
+            <a href="https://psa.gov.ph/statistics/poverty-sae/stat-tables"
+              >PSA · Newer city and municipal poverty estimate tables</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="stats-section stats-competitive" id="competitive-index">
+        <div class="container">
+          <div class="section-header-minimal">
+            <h2 data-i18n="city-stats-cmci">Batangas City Competitive Index</h2>
           </div>
           <div class="cmci-tabs">
             <button class="cmci-tab active" data-pillar="overview" type="button">
@@ -548,346 +784,66 @@
             </button>
           </div>
           <div class="cmci-panel active" id="panel-overview">
-            <div class="cmci-overview-grid">
-              <div class="cmci-pillar-card" data-pillar="economic-dynamism">
-                <div class="pillar-icon"><i class="bi bi-graph-up-arrow"></i></div>
-                <h4 data-i18n="stats-economic-dynamism">Economic Dynamism</h4>
-                <div class="pillar-score">&lt;placeholder&gt;</div>
-                <div class="pillar-trend">&lt;placeholder&gt;</div>
-              </div>
-              <div class="cmci-pillar-card" data-pillar="government-efficiency">
-                <div class="pillar-icon"><i class="bi bi-building-check"></i></div>
-                <h4 data-i18n="stats-government-efficiency">Government Efficiency</h4>
-                <div class="pillar-score">&lt;placeholder&gt;</div>
-                <div class="pillar-trend">&lt;placeholder&gt;</div>
-              </div>
-              <div class="cmci-pillar-card" data-pillar="infrastructure">
-                <div class="pillar-icon"><i class="bi bi-building-gear"></i></div>
-                <h4 data-i18n="stats-infrastructure">Infrastructure</h4>
-                <div class="pillar-score">&lt;placeholder&gt;</div>
-                <div class="pillar-trend">&lt;placeholder&gt;</div>
-              </div>
-              <div class="cmci-pillar-card" data-pillar="resiliency">
-                <div class="pillar-icon"><i class="bi bi-shield-check"></i></div>
-                <h4 data-i18n="stats-resiliency">Resiliency</h4>
-                <div class="pillar-score">&lt;placeholder&gt;</div>
-                <div class="pillar-trend">&lt;placeholder&gt;</div>
-              </div>
-              <div class="cmci-pillar-card" data-pillar="innovation">
-                <div class="pillar-icon"><i class="bi bi-lightbulb"></i></div>
-                <h4 data-i18n="stats-innovation">Innovation</h4>
-                <div class="pillar-score">&lt;placeholder&gt;</div>
-                <div class="pillar-trend">&lt;placeholder&gt;</div>
-              </div>
-            </div>
-            <div class="cmci-chart-container">
-              <h4>
-                <i class="bi bi-bar-chart-line"></i>
-                <span data-i18n="content-51d6498899">&lt;placeholder&gt;</span>
-              </h4>
-              <div class="chart-wrapper">
-                <p class="template-data-placeholder" role="status">&lt;placeholder&gt;</p>
-              </div>
-            </div>
+            <table class="stats-data-table">
+              <caption data-i18n="city-stats-cmci-caption">
+                Historical overall rank among component cities, 2018–2021
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="city-stats-year">Year</th>
+                  <th scope="col" data-i18n="city-stats-rank">Rank</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">2018</th>
+                  <td>13</td>
+                </tr>
+                <tr>
+                  <th scope="row">2019</th>
+                  <td>9</td>
+                </tr>
+                <tr>
+                  <th scope="row">2020</th>
+                  <td>10</td>
+                </tr>
+                <tr>
+                  <th scope="row">2021</th>
+                  <td>7</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
           <div class="cmci-panel" id="panel-economic-dynamism">
-            <div class="cmci-indicator-grid">
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-currency-exchange"></i> Local Economy Size
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-graph-up"></i> Local Economy Growth
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-shop"></i> Active Establishments</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-shield-check"></i> Safety Compliant Business
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-people"></i> Employment Generation
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-            </div>
-            <div class="cmci-chart-container">
-              <h4>
-                <i class="bi bi-graph-up"></i>
-                <span data-i18n="stats-economic-dynamism-trend">Economic Dynamism Trend</span>
-              </h4>
-              <div class="chart-wrapper">
-                <p class="template-data-placeholder" role="status">&lt;placeholder&gt;</p>
-              </div>
-            </div>
+            <p data-i18n="city-stats-cmci-unavailable">
+              This reference publishes the city’s overall rank only.
+            </p>
           </div>
           <div class="cmci-panel" id="panel-government-efficiency">
-            <div class="cmci-indicator-grid">
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-cash-coin"></i> Cost of Living</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-briefcase"></i> Cost of Doing Business
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-bank"></i> Financial Deepening</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-speedometer2"></i> Productivity</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-check2-square"></i> Compliance to Directives
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-            </div>
-            <div class="cmci-chart-container">
-              <h4>
-                <i class="bi bi-graph-up"></i>
-                <span data-i18n="stats-government-efficiency-trend"
-                  >Government Efficiency Trend</span
-                >
-              </h4>
-              <div class="chart-wrapper">
-                <p class="template-data-placeholder" role="status">&lt;placeholder&gt;</p>
-              </div>
-            </div>
+            <p data-i18n="city-stats-cmci-unavailable">
+              This reference publishes the city’s overall rank only.
+            </p>
           </div>
           <div class="cmci-panel" id="panel-infrastructure">
-            <div class="cmci-indicator-grid">
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-signpost-2"></i> Road Network</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-geo-alt"></i> Distance to Ports</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-lightning-charge"></i> Basic Utilities
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-truck"></i> Transportation</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-wifi"></i> IT Capacity</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-            </div>
-            <div class="cmci-chart-container">
-              <h4>
-                <i class="bi bi-graph-up"></i>
-                <span data-i18n="stats-infrastructure-trend">Infrastructure Trend</span>
-              </h4>
-              <div class="chart-wrapper">
-                <p class="template-data-placeholder" role="status">&lt;placeholder&gt;</p>
-              </div>
-            </div>
+            <p data-i18n="city-stats-cmci-unavailable">
+              This reference publishes the city’s overall rank only.
+            </p>
           </div>
           <div class="cmci-panel" id="panel-resiliency">
-            <div class="cmci-indicator-grid">
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-file-earmark-text"></i> DRR Plan</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-calendar-event"></i> Annual Disaster Drill
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-bell"></i> Early Warning System</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-piggy-bank"></i> DRRMP Budget</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-clipboard-data"></i> Risk Assessments
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-            </div>
-            <div class="cmci-chart-container">
-              <h4>
-                <i class="bi bi-graph-up"></i>
-                <span data-i18n="stats-resiliency-trend">Resiliency Trend</span>
-              </h4>
-              <div class="chart-wrapper">
-                <p class="template-data-placeholder" role="status">&lt;placeholder&gt;</p>
-              </div>
-            </div>
+            <p data-i18n="city-stats-cmci-unavailable">
+              This reference publishes the city’s overall rank only.
+            </p>
           </div>
           <div class="cmci-panel" id="panel-innovation">
-            <div class="cmci-indicator-grid">
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-file-code"></i> ICT Plan</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-search"></i> R&amp;D Expenditures
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-laptop"></i> E-BPLS Software</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header"><i class="bi bi-mortarboard"></i> STEM Graduates</div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-              <div class="cmci-indicator-card">
-                <div class="indicator-header">
-                  <i class="bi bi-rocket-takeoff"></i> Innovation Facilities
-                </div>
-                <div class="indicator-value">&lt;placeholder&gt;</div>
-                <div class="indicator-bar">
-                  <div class="indicator-fill"></div>
-                </div>
-              </div>
-            </div>
-            <div class="cmci-chart-container">
-              <h4>
-                <i class="bi bi-graph-up"></i>
-                <span data-i18n="stats-innovation-trend">Innovation Trend</span>
-              </h4>
-              <div class="chart-wrapper">
-                <p class="template-data-placeholder" role="status">&lt;placeholder&gt;</p>
-              </div>
-            </div>
+            <p data-i18n="city-stats-cmci-unavailable">
+              This reference publishes the city’s overall rank only.
+            </p>
           </div>
           <p class="data-source">
-            <i class="bi bi-info-circle"></i> Source:
             <a
-              data-i18n="stats-dti-cities-and-municipalities-competitiveness"
-              href="https://cmci.dti.gov.ph/"
-              rel="noopener noreferrer"
-              target="_blank"
-              >DTI Cities and Municipalities Competitiveness Index (CMCI)</a
+              href="https://calabarzon.depdev.gov.ph/wp-content/uploads/2022/07/2021_Regional-Development-Report_Consolidated-w-Cover-Eval.pdf#page=176"
+              >CALABARZON · 2021 Regional Development Report, Table 16.2 (DTI data)</a
             >
-          </p>
-        </div>
-      </section>
-      <section class="stats-section stats-barchart animate-on-scroll">
-        <div class="container">
-          <div class="section-header-minimal">
-            <span class="section-tag"
-              ><i class="bi bi-bar-chart-fill"></i>
-              <span data-i18n="stats-visual">Visual</span></span
-            >
-            <h2 data-i18n="stats-population-bar-chart">Population Bar Chart</h2>
-            <p data-i18n="content-757c75b0ad">&lt;placeholder&gt;</p>
-          </div>
-          <div class="chart-wrapper chart-wrapper-bar">
-            <p class="template-data-placeholder" role="status">&lt;placeholder&gt;</p>
-          </div>
-          <p class="data-source">
-            <i class="bi bi-info-circle"></i> Source:
-            <a
-              data-i18n="stats-philippine-statistics-authority-psa"
-              href="https://psa.gov.ph/"
-              rel="noopener noreferrer"
-              target="_blank"
-              >Philippine Statistics Authority (PSA)</a
-            >&lt;placeholder&gt;
           </p>
         </div>
       </section>
@@ -898,6 +854,5 @@
     <script defer="" src="../assets/js/info-bar.js"></script>
     <script defer="" src="../assets/js/main.js"></script>
     <script defer="" src="../assets/js/version.js"></script>
-    <script defer="" src="../assets/js/template-data.js"></script>
   </body>
 </html>
