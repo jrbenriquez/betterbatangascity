@@ -158,9 +158,7 @@ test('search input boundaries retain three-to-one contrast and mobile text stays
   }
 });
 
-test('press feedback uses the specified scale and unavailable actions stay static', async ({
-  page,
-}) => {
+test('press feedback uses the specified scale', async ({ page }) => {
   await prepare(page);
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto('/');
@@ -170,12 +168,27 @@ test('press feedback uses the specified scale and unavailable actions stay stati
   await page.waitForTimeout(180);
   expect(await button.evaluate((el) => Number(getComputedStyle(el).scale))).toBeCloseTo(0.96, 2);
   await page.mouse.up();
-  const unavailable = page.locator('.appointment-cta-btn[aria-disabled="true"]').first();
-  await unavailable.hover();
-  await page.mouse.down();
-  expect(await unavailable.evaluate((el) => getComputedStyle(el).transform)).toBe('none');
-  expect(await unavailable.evaluate((el) => getComputedStyle(el).scale)).toBe('1');
-  await page.mouse.up();
+});
+
+test('homepage shows sourced Batangas City history without the scheduling banner', async ({
+  page,
+}) => {
+  await prepare(page);
+  await page.goto('/');
+  await expect(page.locator('.appointment-cta-section')).toHaveCount(0);
+  const history = page.locator('.history-section');
+  await expect(
+    history.getByRole('heading', { name: 'Brief History of Batangas City' })
+  ).toBeVisible();
+  await expect(history.locator('.timeline-year')).toHaveText(['1581', '1601', '1754', '1969']);
+  await expect(history.getByRole('link')).toHaveAttribute(
+    'href',
+    'https://www.batangascity.gov.ph/web/about-the-city/city-profile/historical-background'
+  );
+  await page.locator('.lang-btn[data-lang="fil"]').click();
+  await expect(
+    history.getByRole('heading', { name: 'Maikling Kasaysayan ng Lungsod ng Batangas' })
+  ).toBeVisible();
 });
 
 test('homepage hotlines start compact and expand with keyboard access to calls and directory', async ({

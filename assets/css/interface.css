@@ -579,22 +579,18 @@ body :is(.home-section-header, .section-header) p {
 body .home-section-link {
   white-space: normal;
 }
-body :is(.appointment-cta-section, .quiz-cta-section) {
+body .quiz-cta-section {
   background: #edf3ff;
   background-image: none;
   padding-block: 40px;
 }
-body :is(.appointment-cta-inner, .quiz-cta-inner) {
+body .quiz-cta-inner {
   grid-template-columns: 1fr;
 }
-body :is(.appointment-cta-animation, .quiz-cta-animation) {
+body .quiz-cta-animation {
   display: none;
 }
-body .appointment-cta-heading {
-  font-size: 1.5rem;
-  max-inline-size: 40ch;
-}
-body :is(.appointment-cta-actions, .quiz-cta-actions) {
+body .quiz-cta-actions {
   flex-wrap: wrap;
   gap: 12px;
 }
