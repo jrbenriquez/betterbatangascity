@@ -1,3 +1,4 @@
+const { createHash } = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -9,6 +10,23 @@ const {
   renderServiceGuide,
 } = require('./render-service-review');
 const partials = new Set(['header', 'footer', 'notice', 'info-bar', 'city-hotlines']);
+
+// Version local stylesheets so cached assets and newly deployed HTML use the same palette.
+function versionStylesheets(html, relative) {
+  return html.replace(
+    /(<link\b[^>]*?\bhref=)(["'])([^"']+\.css)(\?[^"']*)?\2/g,
+    (link, attribute, quote, href, query) => {
+      if (/^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(href)) return link;
+      const asset = path.posix.resolve('/', path.posix.dirname(relative), href);
+      if (!asset.startsWith('/assets/')) return link;
+      const contents = fs.readFileSync(path.join(root, asset.slice(1)));
+      const version = createHash('sha256').update(contents).digest('hex').slice(0, 12);
+      const params = new URLSearchParams(query);
+      params.set('v', version);
+      return `${attribute}${quote}${href}?${params}${quote}`;
+    }
+  );
+}
 
 function renderPage(file) {
   const relative = path.relative(root, file).split(path.sep).join('/');
@@ -43,7 +61,7 @@ function renderHtml(source, relative) {
         : partial;
     }
   );
-  return content
+  const html = content
     .replace(
       '</head>',
       `<link rel="stylesheet" href="${prefix}assets/vendor/bootstrap-icons.css"><link rel="stylesheet" href="${prefix}assets/css/interface.css"><link rel="stylesheet" href="${prefix}assets/css/redesign.css"><link rel="preload" as="font" type="font/woff2" crossorigin href="${prefix}assets/fonts/schibsted-grotesk-latin-variable.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="${prefix}assets/fonts/atkinson-hyperlegible-next-latin-variable.woff2"></head>`
@@ -56,6 +74,7 @@ function renderHtml(source, relative) {
       const exact = relative === 'index.html' || relative === section + '/index.html';
       return `class="active" aria-current="${exact ? 'page' : 'location'}"`;
     });
+  return versionStylesheets(html, relative);
 }
 
 module.exports = { renderPage, renderHtml };

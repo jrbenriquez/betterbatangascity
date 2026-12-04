@@ -41,3 +41,19 @@ test('misspelled includes and unsupported modifiers fail rather than publishing 
     /Unknown template modifier/
   );
 });
+
+test('local stylesheets use the same content version at the root and on nested pages', () => {
+  const home = renderHtml(
+    '<head><link href="assets/css/style.css" rel="stylesheet"></head>',
+    'index.html'
+  );
+  const nested = renderHtml(
+    '<head><link rel="stylesheet" href="../assets/css/style.css"><link href="https://example.com/other.css" rel="stylesheet"></head>',
+    'services/index.html'
+  );
+  const version = home.match(/assets\/css\/style\.css\?v=([a-f0-9]{12})/)[1];
+  assert.ok(nested.includes(`href="../assets/css/style.css?v=${version}"`));
+  assert.match(home, /assets\/css\/interface\.css\?v=[a-f0-9]{12}/);
+  assert.match(home, /assets\/css\/redesign\.css\?v=[a-f0-9]{12}/);
+  assert.ok(nested.includes('href="https://example.com/other.css"'));
+});
