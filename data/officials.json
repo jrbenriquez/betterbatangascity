@@ -1,54 +1,313 @@
 {
+  "verified_date": "2026-12-07",
+  "sources": {
+    "roster": {
+      "url": "https://www.batangascity.gov.ph/web/about-the-city/city-government/city-officials",
+      "record_date": "2025-11-27",
+      "verified_date": "2026-12-07"
+    },
+    "minutes": {
+      "url": "https://www.batangascity.gov.ph/web/images/Ordinances2026/ORD202625-018.pdf#page=5",
+      "record_date": "2026-09-21",
+      "approved_date": "2026-09-29",
+      "verified_date": "2026-12-07"
+    },
+    "departments": {
+      "url": "https://www.batangascity.gov.ph/web/about-the-city/city-government/departments-divisions-offices",
+      "record_date": "2026-11-17",
+      "verified_date": "2026-12-07"
+    },
+    "ambida": {
+      "url": "https://www.batangascity.gov.ph/web/current-news/7522-coun-claudette-ambida-bagong-pangulo-ng-four-l-philippines-region-iv-a",
+      "record_date": "2026-02-03",
+      "verified_date": "2026-12-07"
+    },
+    "macaraig": {
+      "url": "https://www.batangascity.gov.ph/web/current-news/8486-resolusyon-para-sa-consumer-awareness-financial-literacy-at-digital-safety-isinusulong-sa-batangas-city",
+      "record_date": "2026-10-15",
+      "verified_date": "2026-12-07"
+    }
+  },
   "mayor": {
-    "name": "<placeholder>",
-    "title": "<placeholder>",
-    "image": "<placeholder>"
+    "name": "Mario Vittorio A. Mariño",
+    "title": "City Mayor",
+    "titleKey": "title-mayor",
+    "source_ids": ["roster", "minutes"]
   },
   "vice_mayor": {
-    "name": "<placeholder>",
-    "title": "<placeholder>",
-    "image": "<placeholder>"
+    "name": "Alyssa Renee A. Cruz",
+    "title": "City Vice Mayor",
+    "titleKey": "title-vice-mayor",
+    "source_ids": ["roster", "minutes"]
   },
   "councilors": [
     {
-      "name": "<placeholder>",
-      "title": "<placeholder>",
-      "image": "<placeholder>"
+      "name": "Maria Claudette U. Ambida",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes", "ambida"]
     },
     {
-      "name": "<placeholder>",
-      "title": "<placeholder>",
-      "image": "<placeholder>"
+      "name": "Aileen Grace A. Montalbo",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
     },
     {
-      "name": "<placeholder>",
-      "title": "<placeholder>",
-      "image": "<placeholder>"
+      "name": "Arthur G. Blanco",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
     },
     {
-      "name": "<placeholder>",
-      "title": "<placeholder>",
-      "image": "<placeholder>"
+      "name": "Andrea Loise F. Macaraig",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes", "macaraig"]
     },
     {
-      "name": "<placeholder>",
-      "title": "<placeholder>",
-      "image": "<placeholder>"
+      "name": "Gerardo A. Dela Roca",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
     },
     {
-      "name": "<placeholder>",
-      "title": "<placeholder>",
-      "image": "<placeholder>"
+      "name": "Armando C. Lazarte",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
     },
     {
-      "name": "<placeholder>",
-      "title": "<placeholder>",
-      "image": "<placeholder>"
+      "name": "Lorenzo A. Gamboa Jr.",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
     },
     {
-      "name": "<placeholder>",
-      "title": "<placeholder>",
-      "image": "<placeholder>"
+      "name": "Ailin Grace O. Dimacuha",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
+    },
+    {
+      "name": "Zester Carlo M. Hernandez",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
+    },
+    {
+      "name": "Jose Jonash Luis F. Tolentino",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
+    },
+    {
+      "name": "Isidra M. Atienza",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
+    },
+    {
+      "name": "Michael C. Villena",
+      "title": "City Councilor",
+      "titleKey": "roster-councilor",
+      "source_ids": ["roster", "minutes"]
+    }
+  ],
+  "ex_officio": [
+    {
+      "name": "Macario L. Macalalad",
+      "title": "Liga ng mga Barangay President (ex officio)",
+      "titleKey": "roster-liga",
+      "source_ids": ["roster", "minutes"]
+    },
+    {
+      "name": "Sherwin C. Tejada",
+      "title": "SK Federation President (ex officio)",
+      "titleKey": "roster-sk",
+      "source_ids": ["roster", "minutes"]
+    }
+  ],
+  "departments": [
+    {
+      "office": "City Civil Registrar",
+      "officeKey": "roster-office-0",
+      "name": "Maria Charisma A. Mojares",
+      "title": "City Civil Registrar",
+      "titleKey": "roster-role-0",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/municipal-civil-registrar.html"
+    },
+    {
+      "office": "City Treasurer’s Office",
+      "officeKey": "roster-office-1",
+      "name": "Eufracio E. Plata",
+      "title": "City Treasurer (OIC)",
+      "titleKey": "roster-role-1",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/municipal-treasurer.html"
+    },
+    {
+      "office": "City Engineering Office",
+      "officeKey": "roster-office-2",
+      "name": "Dwight Virgilio C. Arellano",
+      "title": "City Engineer",
+      "titleKey": "roster-role-2",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/municipal-engineering.html"
+    },
+    {
+      "office": "City Social Welfare and Development Office",
+      "officeKey": "roster-office-3",
+      "name": "Hiyasmin A. Candava",
+      "title": "City Social Welfare and Development Officer",
+      "titleKey": "roster-role-3",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/mswdo-services.html"
+    },
+    {
+      "office": "City Agriculture Office",
+      "officeKey": "roster-office-4",
+      "name": "Flora C. Alvarez",
+      "title": "City Agriculture Officer",
+      "titleKey": "roster-role-4",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/municipal-agriculture.html"
+    },
+    {
+      "office": "City Planning and Development Office",
+      "officeKey": "roster-office-5",
+      "name": "Gilda L. Godoy",
+      "title": "City Planning & Development Coordinator",
+      "titleKey": "roster-role-5",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/municipal-planning.html"
+    },
+    {
+      "office": "City Assessor’s Office",
+      "officeKey": "roster-office-6",
+      "name": "Ruel B. Bool",
+      "title": "City Assessor",
+      "titleKey": "roster-role-6",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/municipal-assessor.html"
+    },
+    {
+      "office": "City Accounting Office",
+      "officeKey": "roster-office-7",
+      "name": "Sherryl B. Bool",
+      "title": "City Accountant",
+      "titleKey": "roster-role-7",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/municipal-accounting.html"
+    },
+    {
+      "office": "City Budget Office",
+      "officeKey": "roster-office-8",
+      "name": "Manolo M. Perlada",
+      "title": "City Budget Officer",
+      "titleKey": "roster-role-8",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/municipal-budget.html"
+    },
+    {
+      "office": "City General Services Office",
+      "officeKey": "roster-office-9",
+      "name": "Jocelyn E. Cantre",
+      "title": "City General Services Officer",
+      "titleKey": "roster-role-9",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/municipal-general-services.html"
+    },
+    {
+      "office": "City Health Office",
+      "officeKey": "roster-office-10",
+      "name": "Rosanna Carmelita A. Barrion",
+      "title": "City Health Officer",
+      "titleKey": "roster-role-10",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "services/health.html"
+    },
+    {
+      "office": "Permits & License Division",
+      "officeKey": "roster-office-11",
+      "name": "Bella A. Palas",
+      "title": "Permits & License Division (OIC)",
+      "titleKey": "roster-role-11",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/business-permits-licensing.html"
+    },
+    {
+      "office": "Human Resource Management Office",
+      "officeKey": "roster-office-12",
+      "name": "Aurea R. Castillo",
+      "title": "Human Resource Management and Development Officer",
+      "titleKey": "roster-role-12",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/human-resource-management.html"
+    },
+    {
+      "office": "City Disaster Risk Reduction and Management Office",
+      "officeKey": "roster-office-13",
+      "name": "Rodrigo D. Dela Roca",
+      "title": "City Disaster Risk Reduction Management Officer",
+      "titleKey": "roster-role-13",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "services/public-safety.html"
+    },
+    {
+      "office": "City Public Market",
+      "officeKey": "roster-office-14",
+      "name": "Marie Shanttelle C. Antenor",
+      "title": "City Market Administrator",
+      "titleKey": "roster-role-14",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": "service-details/seedo-public-market.html"
+    },
+    {
+      "office": "Slaughterhouse",
+      "officeKey": "roster-office-15",
+      "name": null,
+      "title": null,
+      "titleKey": "roster-role-15",
+      "source_ids": ["departments"],
+      "status": "unverified",
+      "service_path": "service-details/seedo-slaughterhouse.html"
+    },
+    {
+      "office": "Public Employment Service Division",
+      "officeKey": "roster-office-16",
+      "name": "Noel Silang",
+      "title": "Public Employment Service Division",
+      "titleKey": "roster-role-16",
+      "source_ids": ["departments"],
+      "status": "verified",
+      "service_path": null
+    }
+  ],
+  "gaps": [
+    {
+      "position": "IPMR",
+      "status": "No current appointment verified in the cited roster or council record; not a finding that the position is vacant."
+    },
+    {
+      "position": "Slaughterhouse head",
+      "status": "Not identified in the November 2026 city department directory. No officeholder inferred."
     }
   ]
 }

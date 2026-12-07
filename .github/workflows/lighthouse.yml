@@ -29,7 +29,7 @@ jobs:
       - name: Test static interface
         env:
           STATIC_TEST_DIR: dist
-        run: npx playwright test tests/template.spec.js tests/interface.spec.js tests/home-redesign.spec.js --project=chrome --workers=2
+        run: npx playwright test tests/template.spec.js tests/interface.spec.js tests/home-redesign.spec.js tests/officials.spec.js --project=chrome --workers=2
 
       - name: Start server
         run: |

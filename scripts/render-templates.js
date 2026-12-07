@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.resolve(__dirname, '..');
+const { renderOfficials } = require('./render-officials');
 const {
   renderServiceReview,
   renderServiceDirectory,
@@ -41,6 +42,7 @@ function renderHtml(source, relative) {
   const content = source.replace(
     /<!--\s*include:([^\s]+)(?:\s+([^\s]+))?\s*-->/g,
     (_, name, modifier) => {
+      if (name === 'officials') return renderOfficials(modifier);
       const serviceRenderers = {
         'service-review': renderServiceReview,
         'service-directory': renderServiceDirectory,
