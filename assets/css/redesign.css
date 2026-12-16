@@ -581,6 +581,20 @@ body[data-section='home'] .site-footer {
 
 body :is(.page-header, .stats-hero, .trans-hero-v2) {
   background: var(--color-ink);
+  color: var(--color-bg);
+}
+body :is(.page-header, .stats-hero, .trans-hero-v2) :is(h1, h2, p, .page-header-desc) {
+  color: var(--color-bg);
+}
+body :is(.page-header, .stats-hero, .trans-hero-v2) :is(p, .page-header-desc) {
+  color: var(--color-on-dark-muted);
+}
+.home-explore .quiz-cta-description {
+  color: var(--color-on-dark-muted);
+}
+body .home-fb-cta {
+  background: var(--color-primary);
+  color: #fff;
 }
 /* Service guides start with a readable title, not an oversized dark banner. */
 body[data-section='service-details'] .page-header {
