@@ -69,6 +69,10 @@ See [the interface review](docs/interface-review.md) for the applied skills, evi
 
 The deployment configuration targets `https://betterbatangascity.org` and publishes built `dist/` files after successful main validation. Follow [the hosting and DNS setup guide](docs/github-pages.md) before activating it. DNS and repository Pages settings are not changed by a local build.
 
+## Know Your Barangay
+
+The homepage links to `government/barangays.html`: all 105 census profiles, name search, shareable links and a sourced three-question civic quiz. All 105 names and July 2024 population counts were checked against PSA’s official table; nine selected office addresses were checked against the 2026 Citizen’s Charter (3rd Edition), pp. 1133–1135, on 16 December 2026. See [evidence, limitations and browser checks](docs/reviews/barangays/README.md). This edition has no boundary map or unverified historical stories.
+
 ## Officials evidence
 
 The homepage and both government pages render city leadership from `data/officials.json` through `include:officials` during preview and build. Update the roster, its dated official sources, the matching position translations and [verification notes](docs/references/batangas-city-officials-2026.md) together. Names are rendered as text without translation keys. See [the officials review](docs/reviews/officials/README.md) for coverage, explicit verification gaps and browser evidence.

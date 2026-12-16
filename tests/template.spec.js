@@ -116,7 +116,7 @@ test('homepage weather failures show retry guidance without a placeholder', asyn
 
 test('language switching and JSON rendering retain literal placeholders', async ({ page }) => {
   await prepare(page);
-  await page.goto('/government/');
+  await page.goto('/contact/');
   for (const lang of ['en', 'fil']) {
     await page.evaluate((lang) => TranslationEngine.switchLanguage(lang), lang);
     expect(await page.locator('body').innerText()).not.toMatch(retired);
