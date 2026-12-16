@@ -1,0 +1,770 @@
+{
+  "census": {
+    "title": "PSA · 2024 Census of Population",
+    "date": "2024-07-01",
+    "url": "https://psa.gov.ph/classification/psgc/barangays/0401005000",
+    "cityPopulation": 358267,
+    "provenance": "All 105 names and 2024 POPCEN counts compared row by row with the official PSA PSGC table retrieved through Parallel; no discrepancies. The total is 358267. Census reference date is confirmed by the PSA CALABARZON 2024 population workbook.",
+    "referenceDateSource": "https://psa.gov.ph/system/files/phcd/CALABARZON_0.xlsx",
+    "verifiedOn": "2026-12-16",
+    "sourceAcquiredOn": "2026-12-01",
+    "extractedTextSha256": "aa676ec9e350ee8d2727b46cd662e295d9d41dccbc72ffed8090a17e0d2e5500"
+  },
+  "officeSource": {
+    "title": "City Government of Batangas Citizen’s Charter 2026 (3rd Edition)",
+    "url": "https://batangascity.gov.ph/web/images/downloads/City-Government-of-Batangas-Citizens-Charter-2026-3rd-Edition.pdf",
+    "verifiedOn": "2026-12-16",
+    "sourceAcquiredOn": "2026-12-12",
+    "pages": 1137,
+    "directoryPages": {
+      "bplo": 1133,
+      "mayor": 1133,
+      "registrar": 1134,
+      "osca": 1133,
+      "hr": 1135,
+      "cdrrmo": 1134,
+      "cswdo": 1135,
+      "agriculture": 1135,
+      "engineer": 1134
+    },
+    "extractedDirectorySha256": "3cb099ae262781b631acf0aaff88887d0e3e5aecbacb0ab4f9193d6125d35b91",
+    "pageNumbering": "Printed directory pages 1133–1135; compared with the full third-edition extraction. All nine selected addresses agree with the existing second-edition address register."
+  },
+  "barangays": [
+    {
+      "id": "alangilan",
+      "name": "Alangilan",
+      "population": 15308,
+      "officeIds": [],
+      "psgcCode": "0401005001"
+    },
+    {
+      "id": "balagtas",
+      "name": "Balagtas",
+      "population": 10996,
+      "officeIds": [],
+      "psgcCode": "0401005003"
+    },
+    {
+      "id": "balete",
+      "name": "Balete",
+      "population": 10948,
+      "officeIds": [],
+      "psgcCode": "0401005004"
+    },
+    {
+      "id": "banaba-center",
+      "name": "Banaba Center",
+      "population": 3003,
+      "officeIds": [],
+      "psgcCode": "0401005006"
+    },
+    {
+      "id": "banaba-ibaba",
+      "name": "Banaba Ibaba",
+      "population": 3514,
+      "officeIds": [],
+      "psgcCode": "0401005009"
+    },
+    {
+      "id": "banaba-kanluran",
+      "name": "Banaba Kanluran",
+      "population": 4201,
+      "officeIds": [],
+      "psgcCode": "0401005007"
+    },
+    {
+      "id": "banaba-silangan",
+      "name": "Banaba Silangan",
+      "population": 2527,
+      "officeIds": [],
+      "psgcCode": "0401005008"
+    },
+    {
+      "id": "barangay-1",
+      "name": "Barangay 1",
+      "population": 742,
+      "officeIds": [],
+      "psgcCode": "0401005055"
+    },
+    {
+      "id": "barangay-10",
+      "name": "Barangay 10",
+      "population": 231,
+      "officeIds": [],
+      "psgcCode": "0401005056"
+    },
+    {
+      "id": "barangay-11",
+      "name": "Barangay 11",
+      "population": 245,
+      "officeIds": [],
+      "psgcCode": "0401005057"
+    },
+    {
+      "id": "barangay-12",
+      "name": "Barangay 12",
+      "population": 1071,
+      "officeIds": [],
+      "psgcCode": "0401005058"
+    },
+    {
+      "id": "barangay-13",
+      "name": "Barangay 13",
+      "population": 519,
+      "officeIds": [],
+      "psgcCode": "0401005059"
+    },
+    {
+      "id": "barangay-14",
+      "name": "Barangay 14",
+      "population": 325,
+      "officeIds": ["bplo"],
+      "psgcCode": "0401005060"
+    },
+    {
+      "id": "barangay-15",
+      "name": "Barangay 15",
+      "population": 118,
+      "officeIds": [],
+      "psgcCode": "0401005061"
+    },
+    {
+      "id": "barangay-16",
+      "name": "Barangay 16",
+      "population": 78,
+      "officeIds": [],
+      "psgcCode": "0401005062"
+    },
+    {
+      "id": "barangay-17",
+      "name": "Barangay 17",
+      "population": 103,
+      "officeIds": ["mayor", "registrar", "osca"],
+      "psgcCode": "0401005063"
+    },
+    {
+      "id": "barangay-18",
+      "name": "Barangay 18",
+      "population": 308,
+      "officeIds": [],
+      "psgcCode": "0401005064"
+    },
+    {
+      "id": "barangay-19",
+      "name": "Barangay 19",
+      "population": 420,
+      "officeIds": [],
+      "psgcCode": "0401005065"
+    },
+    {
+      "id": "barangay-2",
+      "name": "Barangay 2",
+      "population": 511,
+      "officeIds": ["hr"],
+      "psgcCode": "0401005066"
+    },
+    {
+      "id": "barangay-20",
+      "name": "Barangay 20",
+      "population": 2,
+      "officeIds": [],
+      "psgcCode": "0401005067"
+    },
+    {
+      "id": "barangay-21",
+      "name": "Barangay 21",
+      "population": 249,
+      "officeIds": [],
+      "psgcCode": "0401005068"
+    },
+    {
+      "id": "barangay-22",
+      "name": "Barangay 22",
+      "population": 144,
+      "officeIds": [],
+      "psgcCode": "0401005069"
+    },
+    {
+      "id": "barangay-23",
+      "name": "Barangay 23",
+      "population": 499,
+      "officeIds": [],
+      "psgcCode": "0401005070"
+    },
+    {
+      "id": "barangay-24",
+      "name": "Barangay 24",
+      "population": 1253,
+      "officeIds": [],
+      "psgcCode": "0401005071"
+    },
+    {
+      "id": "barangay-3",
+      "name": "Barangay 3",
+      "population": 286,
+      "officeIds": [],
+      "psgcCode": "0401005072"
+    },
+    {
+      "id": "barangay-4",
+      "name": "Barangay 4",
+      "population": 1188,
+      "officeIds": [],
+      "psgcCode": "0401005073"
+    },
+    {
+      "id": "barangay-5",
+      "name": "Barangay 5",
+      "population": 587,
+      "officeIds": [],
+      "psgcCode": "0401005074"
+    },
+    {
+      "id": "barangay-6",
+      "name": "Barangay 6",
+      "population": 2884,
+      "officeIds": [],
+      "psgcCode": "0401005075"
+    },
+    {
+      "id": "barangay-7",
+      "name": "Barangay 7",
+      "population": 586,
+      "officeIds": [],
+      "psgcCode": "0401005076"
+    },
+    {
+      "id": "barangay-8",
+      "name": "Barangay 8",
+      "population": 459,
+      "officeIds": [],
+      "psgcCode": "0401005077"
+    },
+    {
+      "id": "barangay-9",
+      "name": "Barangay 9",
+      "population": 246,
+      "officeIds": [],
+      "psgcCode": "0401005078"
+    },
+    {
+      "id": "bilogo",
+      "name": "Bilogo",
+      "population": 2182,
+      "officeIds": [],
+      "psgcCode": "0401005010"
+    },
+    {
+      "id": "bolbok",
+      "name": "Bolbok",
+      "population": 13260,
+      "officeIds": ["cdrrmo", "cswdo", "agriculture"],
+      "psgcCode": "0401005012"
+    },
+    {
+      "id": "bukal",
+      "name": "Bukal",
+      "population": 3373,
+      "officeIds": [],
+      "psgcCode": "0401005013"
+    },
+    {
+      "id": "calicanto",
+      "name": "Calicanto",
+      "population": 11010,
+      "officeIds": [],
+      "psgcCode": "0401005014"
+    },
+    {
+      "id": "catandala",
+      "name": "Catandala",
+      "population": 734,
+      "officeIds": [],
+      "psgcCode": "0401005016"
+    },
+    {
+      "id": "concepcion",
+      "name": "Concepcion",
+      "population": 4191,
+      "officeIds": [],
+      "psgcCode": "0401005017"
+    },
+    {
+      "id": "conde-itaas",
+      "name": "Conde Itaas",
+      "population": 1359,
+      "officeIds": [],
+      "psgcCode": "0401005018"
+    },
+    {
+      "id": "conde-labak",
+      "name": "Conde Labak",
+      "population": 2244,
+      "officeIds": [],
+      "psgcCode": "0401005019"
+    },
+    {
+      "id": "cuta",
+      "name": "Cuta",
+      "population": 14130,
+      "officeIds": [],
+      "psgcCode": "0401005020"
+    },
+    {
+      "id": "dalig",
+      "name": "Dalig",
+      "population": 3355,
+      "officeIds": [],
+      "psgcCode": "0401005021"
+    },
+    {
+      "id": "dela-paz",
+      "name": "Dela Paz",
+      "population": 2899,
+      "officeIds": [],
+      "psgcCode": "0401005022"
+    },
+    {
+      "id": "dela-paz-pulot-aplaya",
+      "name": "Dela Paz Pulot Aplaya",
+      "population": 619,
+      "officeIds": [],
+      "psgcCode": "0401005023"
+    },
+    {
+      "id": "dela-paz-pulot-itaas",
+      "name": "Dela Paz Pulot Itaas",
+      "population": 512,
+      "officeIds": [],
+      "psgcCode": "0401005024"
+    },
+    {
+      "id": "domoclay",
+      "name": "Domoclay",
+      "population": 4145,
+      "officeIds": [],
+      "psgcCode": "0401005026"
+    },
+    {
+      "id": "dumantay",
+      "name": "Dumantay",
+      "population": 6315,
+      "officeIds": [],
+      "psgcCode": "0401005027"
+    },
+    {
+      "id": "gulod-itaas",
+      "name": "Gulod Itaas",
+      "population": 6368,
+      "officeIds": [],
+      "psgcCode": "0401005028"
+    },
+    {
+      "id": "gulod-labak",
+      "name": "Gulod Labak",
+      "population": 2408,
+      "officeIds": [],
+      "psgcCode": "0401005029"
+    },
+    {
+      "id": "haligue-kanluran",
+      "name": "Haligue Kanluran",
+      "population": 1253,
+      "officeIds": [],
+      "psgcCode": "0401005030"
+    },
+    {
+      "id": "haligue-silangan",
+      "name": "Haligue Silangan",
+      "population": 2104,
+      "officeIds": [],
+      "psgcCode": "0401005031"
+    },
+    {
+      "id": "ilihan",
+      "name": "Ilihan",
+      "population": 4782,
+      "officeIds": [],
+      "psgcCode": "0401005032"
+    },
+    {
+      "id": "kumba",
+      "name": "Kumba",
+      "population": 1259,
+      "officeIds": [],
+      "psgcCode": "0401005033"
+    },
+    {
+      "id": "kumintang-ibaba",
+      "name": "Kumintang Ibaba",
+      "population": 8192,
+      "officeIds": ["engineer"],
+      "psgcCode": "0401005034"
+    },
+    {
+      "id": "kumintang-ilaya",
+      "name": "Kumintang Ilaya",
+      "population": 9970,
+      "officeIds": [],
+      "psgcCode": "0401005035"
+    },
+    {
+      "id": "libjo",
+      "name": "Libjo",
+      "population": 12894,
+      "officeIds": [],
+      "psgcCode": "0401005036"
+    },
+    {
+      "id": "liponpon-isla-verde",
+      "name": "Liponpon, Isla Verde",
+      "population": 505,
+      "officeIds": [],
+      "psgcCode": "0401005037"
+    },
+    {
+      "id": "maapas",
+      "name": "Maapas",
+      "population": 244,
+      "officeIds": [],
+      "psgcCode": "0401005011"
+    },
+    {
+      "id": "mabacong",
+      "name": "Mabacong",
+      "population": 2129,
+      "officeIds": [],
+      "psgcCode": "0401005046"
+    },
+    {
+      "id": "mahabang-dahilig",
+      "name": "Mahabang Dahilig",
+      "population": 1836,
+      "officeIds": [],
+      "psgcCode": "0401005038"
+    },
+    {
+      "id": "mahabang-parang",
+      "name": "Mahabang Parang",
+      "population": 3618,
+      "officeIds": [],
+      "psgcCode": "0401005039"
+    },
+    {
+      "id": "mahacot-kanluran",
+      "name": "Mahacot Kanluran",
+      "population": 917,
+      "officeIds": [],
+      "psgcCode": "0401005041"
+    },
+    {
+      "id": "mahacot-silangan",
+      "name": "Mahacot Silangan",
+      "population": 836,
+      "officeIds": [],
+      "psgcCode": "0401005040"
+    },
+    {
+      "id": "malalim",
+      "name": "Malalim",
+      "population": 1424,
+      "officeIds": [],
+      "psgcCode": "0401005042"
+    },
+    {
+      "id": "malibayo",
+      "name": "Malibayo",
+      "population": 525,
+      "officeIds": [],
+      "psgcCode": "0401005043"
+    },
+    {
+      "id": "malitam",
+      "name": "Malitam",
+      "population": 6570,
+      "officeIds": [],
+      "psgcCode": "0401005044"
+    },
+    {
+      "id": "maruclap",
+      "name": "Maruclap",
+      "population": 1032,
+      "officeIds": [],
+      "psgcCode": "0401005045"
+    },
+    {
+      "id": "pagkilatan",
+      "name": "Pagkilatan",
+      "population": 1763,
+      "officeIds": [],
+      "psgcCode": "0401005047"
+    },
+    {
+      "id": "paharang-kanluran",
+      "name": "Paharang Kanluran",
+      "population": 1308,
+      "officeIds": [],
+      "psgcCode": "0401005048"
+    },
+    {
+      "id": "paharang-silangan",
+      "name": "Paharang Silangan",
+      "population": 1337,
+      "officeIds": [],
+      "psgcCode": "0401005049"
+    },
+    {
+      "id": "pallocan-kanluran",
+      "name": "Pallocan Kanluran",
+      "population": 6760,
+      "officeIds": [],
+      "psgcCode": "0401005051"
+    },
+    {
+      "id": "pallocan-silangan",
+      "name": "Pallocan Silangan",
+      "population": 4593,
+      "officeIds": [],
+      "psgcCode": "0401005050"
+    },
+    {
+      "id": "pinamucan",
+      "name": "Pinamucan",
+      "population": 4371,
+      "officeIds": [],
+      "psgcCode": "0401005052"
+    },
+    {
+      "id": "pinamucan-ibaba",
+      "name": "Pinamucan Ibaba",
+      "population": 1697,
+      "officeIds": [],
+      "psgcCode": "0401005053"
+    },
+    {
+      "id": "pinamucan-silangan",
+      "name": "Pinamucan Silangan",
+      "population": 1203,
+      "officeIds": [],
+      "psgcCode": "0401005054"
+    },
+    {
+      "id": "sampaga",
+      "name": "Sampaga",
+      "population": 4818,
+      "officeIds": [],
+      "psgcCode": "0401005082"
+    },
+    {
+      "id": "san-agapito-isla-verde",
+      "name": "San Agapito, Isla Verde",
+      "population": 1049,
+      "officeIds": [],
+      "psgcCode": "0401005083"
+    },
+    {
+      "id": "san-agustin-kanluran-isla-verde",
+      "name": "San Agustin Kanluran, Isla Verde",
+      "population": 612,
+      "officeIds": [],
+      "psgcCode": "0401005084"
+    },
+    {
+      "id": "san-agustin-silangan-isla-verde",
+      "name": "San Agustin Silangan, Isla Verde",
+      "population": 564,
+      "officeIds": [],
+      "psgcCode": "0401005085"
+    },
+    {
+      "id": "san-andres-isla-verde",
+      "name": "San Andres, Isla Verde",
+      "population": 913,
+      "officeIds": [],
+      "psgcCode": "0401005087"
+    },
+    {
+      "id": "san-antonio-isla-verde",
+      "name": "San Antonio, Isla Verde",
+      "population": 584,
+      "officeIds": [],
+      "psgcCode": "0401005088"
+    },
+    {
+      "id": "san-isidro",
+      "name": "San Isidro",
+      "population": 7593,
+      "officeIds": [],
+      "psgcCode": "0401005090"
+    },
+    {
+      "id": "san-jose-sico",
+      "name": "San Jose Sico",
+      "population": 6054,
+      "officeIds": [],
+      "psgcCode": "0401005092"
+    },
+    {
+      "id": "san-miguel",
+      "name": "San Miguel",
+      "population": 2448,
+      "officeIds": [],
+      "psgcCode": "0401005093"
+    },
+    {
+      "id": "san-pedro",
+      "name": "San Pedro",
+      "population": 1956,
+      "officeIds": [],
+      "psgcCode": "0401005094"
+    },
+    {
+      "id": "santa-clara",
+      "name": "Santa Clara",
+      "population": 12648,
+      "officeIds": [],
+      "psgcCode": "0401005095"
+    },
+    {
+      "id": "santa-rita-aplaya",
+      "name": "Santa Rita Aplaya",
+      "population": 1694,
+      "officeIds": [],
+      "psgcCode": "0401005096"
+    },
+    {
+      "id": "santa-rita-karsada",
+      "name": "Santa Rita Karsada",
+      "population": 20257,
+      "officeIds": [],
+      "psgcCode": "0401005097"
+    },
+    {
+      "id": "santo-domingo",
+      "name": "Santo Domingo",
+      "population": 1688,
+      "officeIds": [],
+      "psgcCode": "0401005099"
+    },
+    {
+      "id": "santo-ni-o",
+      "name": "Santo Niño",
+      "population": 2619,
+      "officeIds": [],
+      "psgcCode": "0401005100"
+    },
+    {
+      "id": "simlong",
+      "name": "Simlong",
+      "population": 4359,
+      "officeIds": [],
+      "psgcCode": "0401005101"
+    },
+    {
+      "id": "sirang-lupa",
+      "name": "Sirang Lupa",
+      "population": 1975,
+      "officeIds": [],
+      "psgcCode": "0401005102"
+    },
+    {
+      "id": "sorosoro-ibaba",
+      "name": "Sorosoro Ibaba",
+      "population": 2769,
+      "officeIds": [],
+      "psgcCode": "0401005103"
+    },
+    {
+      "id": "sorosoro-ilaya",
+      "name": "Sorosoro Ilaya",
+      "population": 9182,
+      "officeIds": [],
+      "psgcCode": "0401005104"
+    },
+    {
+      "id": "sorosoro-karsada",
+      "name": "Sorosoro Karsada",
+      "population": 4120,
+      "officeIds": [],
+      "psgcCode": "0401005105"
+    },
+    {
+      "id": "tabangao-ambulong",
+      "name": "Tabangao Ambulong",
+      "population": 5648,
+      "officeIds": [],
+      "psgcCode": "0401005107"
+    },
+    {
+      "id": "tabangao-aplaya",
+      "name": "Tabangao Aplaya",
+      "population": 2702,
+      "officeIds": [],
+      "psgcCode": "0401005106"
+    },
+    {
+      "id": "tabangao-dao",
+      "name": "Tabangao Dao",
+      "population": 2815,
+      "officeIds": [],
+      "psgcCode": "0401005109"
+    },
+    {
+      "id": "talahib-pandayan",
+      "name": "Talahib Pandayan",
+      "population": 2549,
+      "officeIds": [],
+      "psgcCode": "0401005110"
+    },
+    {
+      "id": "talahib-payapa",
+      "name": "Talahib Payapa",
+      "population": 557,
+      "officeIds": [],
+      "psgcCode": "0401005111"
+    },
+    {
+      "id": "talumpok-kanluran",
+      "name": "Talumpok Kanluran",
+      "population": 2964,
+      "officeIds": [],
+      "psgcCode": "0401005112"
+    },
+    {
+      "id": "talumpok-silangan",
+      "name": "Talumpok Silangan",
+      "population": 2194,
+      "officeIds": [],
+      "psgcCode": "0401005113"
+    },
+    {
+      "id": "tinga-itaas",
+      "name": "Tinga Itaas",
+      "population": 3281,
+      "officeIds": [],
+      "psgcCode": "0401005114"
+    },
+    {
+      "id": "tinga-labak",
+      "name": "Tinga Labak",
+      "population": 7699,
+      "officeIds": [],
+      "psgcCode": "0401005115"
+    },
+    {
+      "id": "tulo",
+      "name": "Tulo",
+      "population": 4491,
+      "officeIds": [],
+      "psgcCode": "0401005116"
+    },
+    {
+      "id": "wawa",
+      "name": "Wawa",
+      "population": 9688,
+      "officeIds": [],
+      "psgcCode": "0401005117"
+    }
+  ]
+}

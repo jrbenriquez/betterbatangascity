@@ -4,6 +4,7 @@ const path = require('node:path');
 
 const root = path.resolve(__dirname, '..');
 const { renderOfficials } = require('./render-officials');
+const { renderBarangays } = require('./render-barangays');
 const {
   renderServiceReview,
   renderServiceDirectory,
@@ -43,6 +44,7 @@ function renderHtml(source, relative) {
     /<!--\s*include:([^\s]+)(?:\s+([^\s]+))?\s*-->/g,
     (_, name, modifier) => {
       if (name === 'officials') return renderOfficials(modifier);
+      if (name === 'barangays') return renderBarangays(modifier);
       const serviceRenderers = {
         'service-review': renderServiceReview,
         'service-directory': renderServiceDirectory,
@@ -66,7 +68,7 @@ function renderHtml(source, relative) {
   const html = content
     .replace(
       '</head>',
-      `<link rel="stylesheet" href="${prefix}assets/vendor/bootstrap-icons.css"><link rel="stylesheet" href="${prefix}assets/css/interface.css"><link rel="stylesheet" href="${prefix}assets/css/redesign.css"><link rel="preload" as="font" type="font/woff2" crossorigin href="${prefix}assets/fonts/schibsted-grotesk-latin-variable.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="${prefix}assets/fonts/atkinson-hyperlegible-next-latin-variable.woff2"></head>`
+      `<link rel="stylesheet" href="${prefix}assets/vendor/bootstrap-icons.css"><link rel="stylesheet" href="${prefix}assets/css/interface.css"><link rel="stylesheet" href="${prefix}assets/css/redesign.css"><link rel="stylesheet" href="${prefix}assets/css/barangays.css"><link rel="preload" as="font" type="font/woff2" crossorigin href="${prefix}assets/fonts/schibsted-grotesk-latin-variable.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="${prefix}assets/fonts/atkinson-hyperlegible-next-latin-variable.woff2"></head>`
     )
     .replace(/<body\b([^>]*)>/, `<body$1 data-section="${section}">`)
     .replace('</body>', `<script defer src="${prefix}assets/js/interface.js"></script></body>`)

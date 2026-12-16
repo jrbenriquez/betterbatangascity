@@ -5,3 +5,6 @@ package-lock.json
 *.min.css
 react-app/.next
 react-app/node_modules
+# Preserve provider extraction formatting and the recorded SHA-256 checksums.
+docs/reviews/barangays/psa-2024-extract.md
+docs/reviews/barangays/charter-2026-third-edition-directory.md

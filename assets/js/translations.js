@@ -1,6 +1,10 @@
 /* Template translations. Replace <placeholder> in all supported languages. */
 const translations = {
   en: {
+    'bgy-title': 'Know Your Barangay',
+    'bgy-explore': 'Explore the barangays →',
+    'bgy-gov-description':
+      'Explore the census profiles of all 105 Batangas City barangays, documented public offices, and a short civic quiz.',
     'roster-verified': 'Verified 7 December 2026.',
     'roster-source': 'Official city roster (27 November 2025)',
     'roster-minutes': 'Council record (21 September 2026), p. 5',
@@ -6442,6 +6446,10 @@ const translations = {
     'ui-social-pending': 'Updates will appear after publication.',
   },
   fil: {
+    'bgy-title': 'Kilalanin ang Iyong Barangay',
+    'bgy-explore': 'Tuklasin ang mga barangay →',
+    'bgy-gov-description':
+      'Tuklasin ang datos ng census ng 105 barangay ng Batangas City, mga naitalang tanggapan, at isang maikling pagsusulit.',
     'roster-verified': 'Napatunayan noong 7 Disyembre 2026.',
     'roster-source': 'Opisyal na talaan ng lungsod (27 Nobyembre 2025)',
     'roster-minutes': 'Tala ng sanggunian (21 Setyembre 2026), p. 5',
