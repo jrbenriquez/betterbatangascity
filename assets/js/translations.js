@@ -6429,8 +6429,8 @@ const translations = {
     'ui-exchange': 'PHP exchange rate',
     'ui-pause': 'Pause updates',
     'ui-resume': 'Resume updates',
-    'ui-social-title': 'Community updates are not connected yet',
-    'ui-social-help': 'A verified public feed will appear here when it is configured.',
+    'ui-social-title': 'Follow BetterBatangasCity on Facebook',
+    'ui-social-help': 'Visit our Facebook page for the latest community updates and announcements.',
     'ui-community-updates': 'Community updates',
     'ui-scroll-table': 'Scroll horizontally to read every column.',
     'ui-table-region': 'Scrollable information table',
@@ -6448,7 +6448,7 @@ const translations = {
     'ui-footer-verify':
       'Information is incomplete. Verify details with the responsible city office.',
     'ui-community-heading': 'Stay informed about Batangas City',
-    'ui-social-pending': 'Updates will appear after publication.',
+    'ui-social-pending': 'Join the conversation on Facebook.',
   },
   fil: {
     'bgy-title': 'Kilalanin ang Iyong Barangay',
@@ -12972,8 +12972,8 @@ const translations = {
     'ui-exchange': 'Palitan ng piso',
     'ui-pause': 'Ihinto ang mga update',
     'ui-resume': 'Ipagpatuloy ang mga update',
-    'ui-social-title': 'Hindi pa nakakonekta ang mga update ng komunidad',
-    'ui-social-help': 'Lilitaw dito ang beripikadong mga update kapag nakahanda na ang koneksyon.',
+    'ui-social-title': 'Sundan ang BetterBatangasCity sa Facebook',
+    'ui-social-help': 'Bisitahin ang aming pahina sa Facebook para sa mga pinakabagong balita at anunsyo ng komunidad.',
     'ui-community-updates': 'Mga update ng komunidad',
     'ui-scroll-table': 'Mag-scroll pahalang upang mabasa ang lahat ng kolum.',
     'ui-table-region': 'Talahanayang maaaring i-scroll',
@@ -12992,7 +12992,7 @@ const translations = {
     'ui-footer-verify':
       'Hindi pa kumpleto ang impormasyon. Tiyakin ang mga detalye sa kinauukulang tanggapan ng lungsod.',
     'ui-community-heading': 'Alamin ang mga balita sa Batangas City',
-    'ui-social-pending': 'Lilitaw ang mga update matapos ilathala.',
+    'ui-social-pending': 'Makilahok sa usapan sa Facebook.',
   },
 };
 
