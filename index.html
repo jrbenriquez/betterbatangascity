@@ -90,8 +90,27 @@
                       placeholder="e.g., birth certificate, business permit"
                       type="search"
                     />
-                    <button class="search-submit-btn" type="submit" data-i18n="redesign-search">
-                      Search
+                    <button
+                      class="search-submit-btn"
+                      type="submit"
+                      aria-label="Search"
+                      data-i18n-aria="redesign-search"
+                    >
+                      <svg
+                        class="search-submit-icon"
+                        aria-hidden="true"
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      >
+                        <circle cx="10.5" cy="10.5" r="6.5" />
+                        <path d="m16 16 4.5 4.5" />
+                      </svg>
+                      <span class="search-submit-label" data-i18n="redesign-search">Search</span>
                     </button>
                   </div>
                   <p class="sr-only" role="status" aria-live="polite" data-search-status></p>

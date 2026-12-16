@@ -582,6 +582,40 @@ body[data-section='home'] .site-footer {
 body :is(.page-header, .stats-hero, .trans-hero-v2) {
   background: var(--color-ink);
 }
+/* Service guides start with a readable title, not an oversized dark banner. */
+body[data-section='service-details'] .page-header {
+  background: var(--color-bg-alt);
+  padding-block: 16px 24px;
+}
+body[data-section='service-details'] .page-header :is(h1, p) {
+  color: var(--color-ink);
+}
+body[data-section='service-details'] .page-header h1 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+body[data-section='service-details'] .page-header + .charter-review {
+  padding-top: 24px;
+}
+.search-submit-icon {
+  display: none;
+}
+@media (max-width: 768px) {
+  body .home-search-box .search-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: 52px;
+    block-size: 52px;
+    padding: 0;
+  }
+  .home-search-box .search-submit-label {
+    display: none;
+  }
+  .home-search-box .search-submit-icon {
+    display: block;
+  }
+}
 body :is(.page-header-badge, .stats-hero-badge, .trans-hero-badge-v2, .section-tag) {
   background: #dff0e4;
   color: var(--color-primary-dark);
