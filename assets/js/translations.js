@@ -67,6 +67,11 @@ const translations = {
     'redesign-explore-heading': 'Get to know your city',
     'redesign-explore': 'Explore',
     'redesign-contribute': 'Contribute',
+    'contribute-heading': 'A better site, built together.',
+    'contribute-subtitle': 'Made for the community. Maintained by people like you.',
+    'contribute-welcome':
+      'Help build, improve, and manage this site. Share your skills, suggest an idea, or help keep information up to date. Everyone is welcome — just let us know how you’d like to help.',
+    'contribute-upkeep': 'Site Upkeep & Feedback',
     'redesign-unofficial': 'Unofficial community portal',
     'redesign-community-notice': 'Community notice',
     'redesign-quick-quiz': 'Quick quiz',
@@ -6512,6 +6517,11 @@ const translations = {
     'redesign-explore-heading': 'Kilalanin ang iyong lungsod',
     'redesign-explore': 'Kilalanin',
     'redesign-contribute': 'Makibahagi',
+    'contribute-heading': 'Sama-sama para sa mas magandang site.',
+    'contribute-subtitle': 'Para sa komunidad. Inaalagaan ng mga taong tulad mo.',
+    'contribute-welcome':
+      'Tumulong sa pagbuo, pagpapahusay, at pangangasiwa ng site na ito. Ibahagi ang iyong kakayahan o ideya, o tumulong sa pag-update ng impormasyon. Bukas ito sa lahat — sabihin lang kung paano mo gustong tumulong.',
+    'contribute-upkeep': 'Pangangalaga ng Site at Mungkahi',
     'redesign-unofficial': 'Di-opisyal na portal ng komunidad',
     'redesign-community-notice': 'Pabatid sa komunidad',
     'redesign-quick-quiz': 'Maikling pagsusulit',
