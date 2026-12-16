@@ -24,7 +24,11 @@ function all(d) {
           ? { executablePath: '/usr/bin/chromium' }
           : { channel: 'chrome' }),
     }),
-    p = await b.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
+    p = await b.newPage({
+      viewport: { width: Number(process.env.REVIEW_VIEWPORT_WIDTH || 1440), height: 1000 },
+      reducedMotion: 'reduce',
+      serviceWorkers: 'block',
+    });
   await p.addInitScript(() => {
     try {
       localStorage.setItem('bs-vol-popup-v1', '1');
@@ -47,7 +51,7 @@ function all(d) {
         return s[0] * 0.2126 + s[1] * 0.7152 + s[2] * 0.0722;
       };
       const list = [];
-      for (const el of document.querySelectorAll('main *,footer *')) {
+      for (const el of document.querySelectorAll('header *,main *,footer *')) {
         if (
           ![...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) ||
           el.closest('[aria-disabled=true],button:disabled,[hidden],.main-nav:not(.active)')
