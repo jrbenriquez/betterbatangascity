@@ -170,7 +170,7 @@ const translations = {
     'hotline-other': 'Other city contacts & utilities',
     'hotline-hospitals': 'Hospitals',
     'hotline-provenance':
-      'Transcribed from the official listing supplied on 11 November 2026. Numbers have not been call-tested.',
+      'Transcribed from the official listing supplied on 11 November 2026. Camillus numbers come from the hospital’s Facebook post. Numbers have not been call-tested.',
 
     'nav-home': 'Home',
     'nav-services': 'Services',
@@ -6623,7 +6623,7 @@ const translations = {
     'hotline-other': 'Iba pang kontak at serbisyo sa lungsod',
     'hotline-hospitals': 'Mga Ospital',
     'hotline-provenance':
-      'Kinopya mula sa opisyal na listahang ibinigay noong 11 Nobyembre 2026. Hindi pa nasubukang tawagan ang mga numero.',
+      'Kinopya mula sa opisyal na listahang ibinigay noong 11 Nobyembre 2026. Mula sa Facebook post ng ospital ang mga numero ng Camillus. Hindi pa nasubukang tawagan ang mga numero.',
 
     'nav-home': 'Tahanan',
     'nav-services': 'Mga Serbisyo',
