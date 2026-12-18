@@ -581,8 +581,9 @@ const translations = {
     'faq-contact-help':
       "If you didn't find the answer you were looking for, please don't hesitate to contact us. We're here to help!",
     'faq-search': 'Search FAQ',
-    'contact-title': 'Contact Us',
-    'contact-subtitle': "We're here to help. Reach out to us through any of these channels.",
+    'contact-title': 'Contacts and Hotlines',
+    'contact-subtitle':
+      'Find emergency hotlines and numbers for city services, utilities, and hospitals.',
     'contact-send-message': 'Send Us a Message',
     'contact-form-subtitle': 'Have a question, suggestion, or feedback? Fill out the form below.',
     'contact-office-hours': 'Office Hours',
@@ -7050,9 +7051,9 @@ const translations = {
     'faq-contact-help':
       'Kung hindi mo nahanap ang sagot na hinahanap mo, huwag mag-atubiling makipag-ugnayan sa amin. Nandito kami para tumulong!',
     'faq-search': 'Maghanap sa FAQ',
-    'contact-title': 'Makipag-ugnayan sa Amin',
+    'contact-title': 'Mga Kontak at Hotline',
     'contact-subtitle':
-      'Nandito kami para tumulong. Makipag-ugnayan sa amin sa alinman sa mga channel na ito.',
+      'Hanapin ang mga hotline para sa emerhensiya at mga numero ng mga tanggapan ng lungsod, serbisyo ng tubig at kuryente, at ospital.',
     'contact-send-message': 'Magpadala ng Mensahe',
     'contact-form-subtitle': 'May tanong, mungkahi, o feedback? Punan ang form sa ibaba.',
     'contact-office-hours': 'Oras ng Opisina',
