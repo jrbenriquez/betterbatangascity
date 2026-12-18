@@ -53,7 +53,9 @@ const publishedContacts = new Set([
   'tel:+63437234144',
   'tel:+63437232508',
   'tel:+63434038642',
-  'tel:+639189942074',
+  'tel:+63437403162',
+  'tel:+63437403087',
+  'tel:+63437403088',
 ]);
 const problems = [];
 let count = 0;
