@@ -86,7 +86,7 @@ test('every exported page is static and free of retired local content', async ({
       );
     }
     // Published city numbers are limited to the homepage card and contact directory.
-    const phoneCount = route === '/index.html' ? 14 : route === '/contact/index.html' ? 21 : 0;
+    const phoneCount = route === '/index.html' ? 14 : route === '/contact/index.html' ? 23 : 0;
     await expect(page.locator('a[href^="tel:"]'), route).toHaveCount(phoneCount);
     await expect(page.locator('.city-phone a[href^="tel:"]'), route).toHaveCount(phoneCount);
   }
@@ -114,13 +114,16 @@ test('homepage weather failures show retry guidance without a placeholder', asyn
   await expect(page.locator('.info-bar')).toHaveCount(0);
 });
 
-test('language switching and JSON rendering retain literal placeholders', async ({ page }) => {
+test('contact directory stays placeholder-free in both languages and JSON preserves literal placeholders', async ({
+  page,
+}) => {
   await prepare(page);
   await page.goto('/contact/');
   for (const lang of ['en', 'fil']) {
     await page.evaluate((lang) => TranslationEngine.switchLanguage(lang), lang);
     expect(await page.locator('body').innerText()).not.toMatch(retired);
-    await expect(page.locator('main')).toContainText('<placeholder>');
+    await expect(page.locator('main')).not.toContainText('<placeholder>');
+    await expect(page.locator('main section:not(.page-header)').first()).toHaveId('city-contacts');
   }
   await page.goto('/legislative/ordinance-framework.html');
   await expect(page.locator('#ordinance-table-body')).toContainText('<placeholder>');
