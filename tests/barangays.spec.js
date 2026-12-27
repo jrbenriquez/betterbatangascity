@@ -111,12 +111,13 @@ for (const width of [1440, 390]) {
       .locator('.bgy-explorer')
       .screenshot({ path: `test-results/barangays-profile-${width}.png` });
     // A denied clipboard must leave a selectable, correct permalink.
-    await page.evaluate(() =>
+    await page.evaluate(() => {
+      Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
       Object.defineProperty(navigator, 'clipboard', {
         configurable: true,
         value: { writeText: () => Promise.reject(new Error('denied')) },
-      })
-    );
+      });
+    });
     await profile.getByRole('button', { name: /Share this barangay/ }).click();
     await expect(page.locator('#bgy-share-link')).toHaveValue(/#bolbok$/);
     await page.reload();

@@ -12974,7 +12974,8 @@ const translations = {
     'ui-pause': 'Ihinto ang mga update',
     'ui-resume': 'Ipagpatuloy ang mga update',
     'ui-social-title': 'Sundan ang BetterBatangasCity sa Facebook',
-    'ui-social-help': 'Bisitahin ang aming pahina sa Facebook para sa mga pinakabagong balita at anunsyo ng komunidad.',
+    'ui-social-help':
+      'Bisitahin ang aming pahina sa Facebook para sa mga pinakabagong balita at anunsyo ng komunidad.',
     'ui-community-updates': 'Mga update ng komunidad',
     'ui-scroll-table': 'Mag-scroll pahalang upang mabasa ang lahat ng kolum.',
     'ui-table-region': 'Talahanayang maaaring i-scroll',
@@ -13002,6 +13003,129 @@ const translations = {
  * Features: Auto-detection, fallback support, dynamic content, pluralization
  * Updated: 2025-12-10
  */
+Object.assign(translations.en, {
+  'launch-transparency-title': 'Budget & Financial Transparency',
+  'launch-deferred': 'This section is not part of the current release.',
+  'launch-transparency-status':
+    'Budget and project records have not been published here. We will consider adding them once we have dated official sources and a way to keep them current.',
+  'launch-services': 'City services',
+  'launch-contacts': 'Contacts and hotlines',
+  'launch-legislative-title': 'Legislative Documents',
+  'launch-legislative-status':
+    'Our local ordinance and resolution collection is not available. For an official document, contact the responsible city office.',
+  'launch-ordinances-title': 'Ordinances',
+  'launch-ordinances-status':
+    'We have not published a verified ordinance register. This page does not provide legal guidance or a complete list of city ordinances.',
+  'launch-resolutions-title': 'Resolutions',
+  'launch-resolutions-status':
+    'We have not published a verified resolution register. Request official records from the responsible city office.',
+  'launch-faq-title': 'Frequently Asked Questions',
+  'launch-faq-status':
+    'The general FAQ is under review. Use our service guides for source-backed summaries and the official Citizen’s Charter for full requirements, fees and processing times.',
+  'launch-privacy-title': 'Privacy',
+  'launch-privacy-intro':
+    'BetterBatangasCity is an unofficial community information portal. You can browse it without creating an account.',
+  'launch-privacy-storage': 'Browser storage',
+  'launch-privacy-storage-copy':
+    'The site saves your language preference and whether you have dismissed the volunteer invitation in your browser. It also remembers a dismissed install prompt for the current browser session. You can clear these using your browser’s site data settings.',
+  'launch-privacy-hosting': 'Hosting and external services',
+  'launch-privacy-hosting-copy':
+    'GitHub Pages hosts this site and Cloudflare serves its traffic. These providers receive request information such as your IP address. Weather loads from Open-Meteo, exchange rates from ExchangeRate-API, and maps from OpenStreetMap when those features appear on a page. Their privacy policies govern their handling of requests.',
+  'launch-privacy-analytics':
+    'The site has no configured analytics tracker. Facebook links open an external page; this site does not load a Facebook feed or social tracking widget.',
+  'launch-privacy-email': 'Messages and corrections',
+  'launch-privacy-email-copy':
+    'Contribution links open your email app. If you email us, your email provider and the receiving mailbox process your message. Please do not send identity documents, medical records or other sensitive personal information.',
+  'launch-maintainers': 'Contact the community maintainers',
+  'launch-terms-title': 'Terms of Use',
+  'launch-terms-intro':
+    'This is an unofficial community portal, independent of the Batangas City government. It provides information and links; it does not issue documents, accept government payments or submit service applications.',
+  'launch-terms-verify': 'Verify before acting',
+  'launch-terms-verify-copy':
+    'Service summaries can become outdated. Check the linked official source and confirm requirements, fees, office hours and eligibility with the responsible office. This site does not provide legal, financial or medical advice.',
+  'launch-terms-sources': 'Sources and external links',
+  'launch-terms-sources-copy':
+    'Linked records and websites belong to their respective publishers. Follow their terms when using their content. A link does not mean the publisher endorses this portal.',
+  'launch-terms-corrections':
+    'If you find an error, send the page link and the official source that supports a correction through our contribution contact.',
+  'launch-correction': 'Suggest a correction',
+  'launch-access-title': 'Accessibility',
+  'launch-access-intro':
+    'We aim to make city information usable with a keyboard, on small screens and with enlarged text. The site includes a skip link, keyboard navigation, reduced-motion support and English and Filipino language controls.',
+  'launch-access-limits':
+    'Automated checks do not cover every access need. External maps and linked documents may have accessibility limitations. We have not completed an independent accessibility audit.',
+  'launch-access-report':
+    'If you have trouble using a page, tell us its link, what you were trying to do and the browser or assistive technology you use. Please leave out sensitive personal information.',
+  'launch-access-report-link': 'Report an accessibility problem',
+  'launch-sitemap-title': 'Site map',
+  'launch-home': 'Home',
+  'launch-officials': 'City officials',
+  'launch-barangays': 'Barangays and quiz',
+  'launch-stats': 'City statistics',
+  'launch-news': 'Community updates',
+});
+Object.assign(translations.fil, {
+  'launch-transparency-title': 'Badyet at Pananalapi',
+  'launch-deferred': 'Hindi kasama ang seksiyong ito sa kasalukuyang bersiyon.',
+  'launch-transparency-status':
+    'Hindi pa nailalathala rito ang mga tala ng badyet at proyekto. Pag-aaralan namin ang pagdagdag nito kapag may opisyal na sangguniang may petsa at paraan upang mapanatiling napapanahon ang mga tala.',
+  'launch-services': 'Mga serbisyo ng lungsod',
+  'launch-contacts': 'Mga kontak at hotline',
+  'launch-legislative-title': 'Mga Dokumentong Pambatas',
+  'launch-legislative-status':
+    'Hindi pa available ang aming koleksiyon ng mga lokal na ordinansa at resolusyon. Para sa opisyal na dokumento, makipag-ugnayan sa kaukulang tanggapan ng lungsod.',
+  'launch-ordinances-title': 'Mga Ordinansa',
+  'launch-ordinances-status':
+    'Hindi pa kami naglalathala ng beripikadong talaan ng ordinansa. Ang pahinang ito ay hindi gabay na legal o kumpletong listahan ng mga ordinansa ng lungsod.',
+  'launch-resolutions-title': 'Mga Resolusyon',
+  'launch-resolutions-status':
+    'Hindi pa kami naglalathala ng beripikadong talaan ng resolusyon. Humiling ng opisyal na mga tala sa kaukulang tanggapan ng lungsod.',
+  'launch-faq-title': 'Mga Madalas Itanong',
+  'launch-faq-status':
+    'Sinusuri pa ang pangkalahatang FAQ. Gamitin ang aming mga gabay sa serbisyo para sa mga buod na may sanggunian at ang opisyal na Citizen’s Charter para sa kumpletong mga kinakailangan, bayad at oras ng pagproseso.',
+  'launch-privacy-title': 'Pagkapribado',
+  'launch-privacy-intro':
+    'Ang BetterBatangasCity ay isang di-opisyal na portal ng impormasyon para sa komunidad. Maaari itong gamitin nang walang account.',
+  'launch-privacy-storage': 'Imbakan ng browser',
+  'launch-privacy-storage-copy':
+    'Iniimbak ng site sa iyong browser ang piniling wika at kung isinara mo na ang paanyaya sa pagboluntaryo. Tinatandaan din nito kung isinara ang paanyaya sa pag-install para sa kasalukuyang session ng browser. Maaari mong burahin ang mga ito sa mga setting ng datos ng site sa iyong browser.',
+  'launch-privacy-hosting': 'Hosting at mga panlabas na serbisyo',
+  'launch-privacy-hosting-copy':
+    'Naka-host ang site sa GitHub Pages at dumadaan ang trapiko nito sa Cloudflare. Tumatanggap ang mga provider na ito ng impormasyon sa request gaya ng iyong IP address. Nagmumula ang lagay ng panahon sa Open-Meteo, palitan ng pera sa ExchangeRate-API, at mapa sa OpenStreetMap kapag nasa pahina ang mga tampok na iyon. Saklaw ng kani-kanilang patakaran sa pagkapribado ang mga request na iyon.',
+  'launch-privacy-analytics':
+    'Walang naka-configure na analytics tracker ang site. Ang mga link sa Facebook ay nagbubukas ng panlabas na pahina; hindi naglo-load ang site ng Facebook feed o social tracking widget.',
+  'launch-privacy-email': 'Mga mensahe at pagwawasto',
+  'launch-privacy-email-copy':
+    'Binubuksan ng mga link para sa kontribusyon ang iyong email app. Kapag nag-email ka, pinoproseso ng iyong email provider at ng tatanggap na mailbox ang mensahe. Huwag magpadala ng mga dokumento ng pagkakakilanlan, rekord na medikal o iba pang sensitibong personal na impormasyon.',
+  'launch-maintainers': 'Makipag-ugnayan sa mga tagapangasiwa ng komunidad',
+  'launch-terms-title': 'Mga Tuntunin sa Paggamit',
+  'launch-terms-intro':
+    'Ito ay isang di-opisyal na portal ng komunidad na hiwalay sa pamahalaan ng Batangas City. Nagbibigay ito ng impormasyon at mga link; hindi ito nag-iisyu ng mga dokumento, tumatanggap ng bayad sa pamahalaan o nagsusumite ng mga aplikasyon sa serbisyo.',
+  'launch-terms-verify': 'Tiyakin bago kumilos',
+  'launch-terms-verify-copy':
+    'Maaaring maluma ang mga buod ng serbisyo. Suriin ang nakaugnay na opisyal na sanggunian at tiyakin ang mga kinakailangan, bayad, oras ng tanggapan at kuwalipikasyon sa kaukulang tanggapan. Hindi nagbibigay ang site ng payong legal, pinansiyal o medikal.',
+  'launch-terms-sources': 'Mga sanggunian at panlabas na link',
+  'launch-terms-sources-copy':
+    'Ang mga nakaugnay na tala at website ay pag-aari ng kani-kanilang tagapaglathala. Sundin ang kanilang mga tuntunin sa paggamit ng nilalaman. Ang isang link ay hindi nangangahulugang ineendorso ng tagapaglathala ang portal na ito.',
+  'launch-terms-corrections':
+    'Kung may makitang mali, ipadala sa aming kontak para sa kontribusyon ang link ng pahina at opisyal na sanggunian para sa pagwawasto.',
+  'launch-correction': 'Magmungkahi ng pagwawasto',
+  'launch-access-title': 'Accessibility',
+  'launch-access-intro':
+    'Layunin naming magamit ang impormasyon ng lungsod gamit ang keyboard, sa maliit na screen at sa pinalaking teksto. May skip link, nabigasyon sa keyboard, suporta sa reduced motion, at mga kontrol sa wikang English at Filipino ang site.',
+  'launch-access-limits':
+    'Hindi saklaw ng awtomatikong pagsusuri ang lahat ng pangangailangan. Maaaring may limitasyon sa accessibility ang mga panlabas na mapa at nakaugnay na dokumento. Hindi pa kami nakapagsagawa ng independiyenteng accessibility audit.',
+  'launch-access-report':
+    'Kung nahihirapang gamitin ang isang pahina, sabihin sa amin ang link nito, ang nais mong gawin at ang browser o assistive technology na gamit mo. Huwag isama ang sensitibong personal na impormasyon.',
+  'launch-access-report-link': 'Mag-ulat ng problema sa accessibility',
+  'launch-sitemap-title': 'Mapa ng site',
+  'launch-home': 'Home',
+  'launch-officials': 'Mga opisyal ng lungsod',
+  'launch-barangays': 'Mga barangay at pagsusulit',
+  'launch-stats': 'Estadistika ng lungsod',
+  'launch-news': 'Mga balita ng komunidad',
+});
+
 const TranslationEngine = {
   currentLang: 'en',
   defaultLang: 'en',

@@ -8,7 +8,6 @@
       content="Latest news, updates, and announcements from LGU Batangas City. Stay informed about city programs, events, and community developments."
       name="description"
     />
-    <meta content="&lt;placeholder&gt;" name="author" />
     <meta
       content="Batangas City news, LGU updates, city announcements, Batangas City Batangas, community news, government updates, local news, cityity announcements"
       name="keywords"
@@ -71,19 +70,14 @@
       </section>
       <section class="section">
         <div class="container">
-          <div aria-label="News articles" class="news-card-grid" id="news-grid" role="feed">
-            <article aria-label="Loading" class="news-card">
-              <div class="news-card-header">
-                <span class="badge badge-info" data-i18n="news-loading">Loading</span>
-                <span class="news-card-date">...</span>
-              </div>
-              <div class="news-card-body">
-                <h3 class="news-card-title" data-i18n="news-loading-news">Loading news...</h3>
-                <p class="news-card-desc" data-i18n="content-0fdd46b51c">
-                  Fetching news and updates from Batangas City.
-                </p>
-              </div>
-            </article>
+          <div aria-label="News articles" class="news-card-grid" id="news-grid" role="region">
+            <div class="empty-state">
+              <h3 data-i18n="ui-news-empty">No updates published yet</h3>
+              <p data-i18n="ui-news-help">
+                Published community announcements will appear here. For current advice, contact the
+                responsible city office.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -103,8 +97,12 @@
           </div>
           <p class="fb-feed-fallback">
             For the latest posts,
-            <a href="https://www.facebook.com/betterbatangascity/" target="_blank" rel="noopener noreferrer"
-              >Visit BetterBatangasCity on Facebook <i aria-hidden="true" class="bi bi-box-arrow-up-right"></i>
+            <a
+              href="https://www.facebook.com/betterbatangascity/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Visit BetterBatangasCity on Facebook
+              <i aria-hidden="true" class="bi bi-box-arrow-up-right"></i>
             </a>
           </p>
         </div>

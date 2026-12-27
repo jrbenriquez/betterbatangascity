@@ -1643,3 +1643,17 @@ body[data-section='service-details'] .breadcrumb a {
     font-size: 0.8125rem;
   }
 }
+
+.launch-copy {
+  max-width: 54rem;
+}
+.launch-copy h2 {
+  margin-top: 2rem;
+}
+.launch-copy p,
+.launch-copy li {
+  line-height: 1.7;
+}
+.launch-copy li {
+  margin-block: 0.5rem;
+}

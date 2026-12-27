@@ -17,16 +17,13 @@
       'ui-weather-help',
       'Check your connection and retry. No estimated weather is shown.'
     );
-    const value = document.createElement('span');
-    value.className = 'template-placeholder';
-    value.textContent = '<placeholder>';
     const retry = document.createElement('button');
     retry.type = 'button';
     retry.className = 'btn btn-secondary';
     retry.dataset.i18n = 'ui-weather-retry';
     retry.textContent = copy('ui-weather-retry', 'Retry weather');
     retry.addEventListener('click', weather);
-    container.append(heading, help, value, retry);
+    container.append(heading, help, retry);
   }
   const setText = (selector, value) => {
     const node = document.querySelector(selector);
@@ -53,7 +50,7 @@
     );
   }
   async function weather() {
-    setText('.weather-temp', '<placeholder>');
+    setText('.weather-temp', 'Unavailable');
     const container = document.getElementById('weather-container');
     if (container) {
       container.classList.add('empty-state');
@@ -86,10 +83,10 @@
         const details = document.createElement('p');
         const humidity = Number.isFinite(current.relative_humidity_2m)
           ? current.relative_humidity_2m + '%'
-          : '<placeholder>';
+          : 'Unavailable';
         const wind = Number.isFinite(current.wind_speed_10m)
           ? current.wind_speed_10m + ' km/h'
-          : '<placeholder>';
+          : 'Unavailable';
         details.textContent = 'Humidity: ' + humidity + ' · Wind: ' + wind;
         const source = document.createElement('p');
         source.textContent =
@@ -103,7 +100,7 @@
     }
   }
   async function exchange() {
-    setText('.rate-display', '<placeholder>');
+    setText('.rate-display', 'Unavailable');
     try {
       const response = await fetch(config.exchangeEndpoint, { signal: AbortSignal.timeout(10000) });
       if (!response.ok) return;
