@@ -36,9 +36,7 @@ test('FAQ answers can be opened and closed without a pointer', async ({ page }) 
   await page.keyboard.press('Space');
   await expect(question).toHaveAttribute('aria-expanded', 'false');
 });
-test('indicator and legislative tabs expose selection and respond to arrow keys', async ({
-  page,
-}) => {
+test('statistics tabs expose selection and respond to arrow keys', async ({ page }) => {
   await prepare(page);
   await page.goto('/statistics/');
   const first = page.locator('.cmci-tab').first();
@@ -47,11 +45,6 @@ test('indicator and legislative tabs expose selection and respond to arrow keys'
   await expect(page.locator('#panel-economic-dynamism')).toBeVisible();
   await expect(page.locator('#panel-overview')).toBeHidden();
   await expect(page.locator('.cmci-tab').nth(1)).toHaveAttribute('aria-selected', 'true');
-  await page.goto('/legislative/');
-  await page.locator('.leg-tab-btn').first().focus();
-  await page.keyboard.press('End');
-  await expect(page.locator('#resolutions')).toBeVisible();
-  await expect(page.locator('#ordinances')).toBeHidden();
 });
 test('unpublished news and unavailable weather explain what to do next', async ({ page }) => {
   await prepare(page);
@@ -89,13 +82,16 @@ test('reduced motion removes movement and narrow RTL/FIL views keep content avai
   ).toBeLessThanOrEqual(1);
   await expect(page.locator('main')).toBeVisible();
 });
-test('table scrolling is local and labeled on a narrow screen', async ({ page }) => {
+test('published statistics tables fit a narrow screen without unnecessary keyboard stops', async ({
+  page,
+}) => {
   await prepare(page);
   await page.setViewportSize({ width: 320, height: 844 });
-  await page.goto('/legislative/ordinance-framework.html');
-  const region = page.locator('.scrollable-table[tabindex="0"]').first();
-  await expect(region).toBeVisible();
-  await expect(region).toHaveAttribute('aria-describedby', /table-hint-/);
+  await page.goto('/statistics/');
+  const tables = page.locator('.scrollable-table');
+  expect(await tables.count()).toBeGreaterThan(0);
+  await expect(tables.first()).toBeVisible();
+  await expect(page.locator('.scrollable-table[tabindex="0"]')).toHaveCount(0);
   expect(
     await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
   ).toBeLessThanOrEqual(1);

@@ -1,6 +1,6 @@
 # Static LGU website template
 
-This unofficial Batangas City community portal uses plain HTML, CSS, JavaScript and JSON. It has no framework or added dependencies. Build it once and serve the resulting files from any static host; production needs no application server or database. The city name is filled in; unverified officials, contacts, fees, statistics and records remain placeholders.
+This unofficial Batangas City community portal uses plain HTML, CSS, JavaScript and JSON. It has no framework or added dependencies. Build it once and serve the resulting files from any static host; production needs no application server or database. The launch publishes reviewed services, officials, contacts and statistics. Unfinished collections are deferred; unused draft datasets remain in the source tree.
 
 ## Preview and build
 
@@ -61,7 +61,7 @@ See [LICENSE](LICENSE). The original copyright notices are retained as required 
 
 ## Interface maintenance and visual comparisons
 
-Shared interface styles live in `assets/css/interface.css`. The existing blue brand and spacing scale are retained. `assets/js/interface.js` supplies keyboard-accessible FAQs/tabs, local table scrolling and readable template markers. The notice and optional local-information strip are shared templates. Missing records still display `<placeholder>`; unavailable actions stay inactive. Fonts and icons are local assets with their license notices alongside them.
+Shared interface styles live in `assets/css/interface.css`. The existing blue brand and spacing scale are retained. `assets/js/interface.js` supplies keyboard-accessible FAQs/tabs, local table scrolling and readable template markers. The notice and optional local-information strip are shared templates. Public pages explain unavailable content; deferred collections are excluded from launch navigation. Fonts and icons are local assets with their license notices alongside them.
 
 See [the interface review](docs/interface-review.md) for the applied skills, evidence, verified scope, test commands and screenshot reproduction. The before/after gallery is generated outside the production build.
 
@@ -80,3 +80,11 @@ The homepage and both government pages render city leadership from `data/officia
 ## Service evidence and office locations
 
 `data/service-review.json` records the 2026 (2nd Edition) Citizen’s Charter source, PDF hash, page citations, office addresses and the applicability of every indexed service. Category pages and the public service map render static HTML from this register. Update evidence here rather than duplicating office addresses. Inherited detail-page process tables have been replaced with source-backed summaries and links to the exact official transaction. Full requirements, fee tables and processing timelines remain in the linked Charter rather than being guessed or partially copied. See [the service review](docs/service-review.md) and [CSV crosswalk](docs/service-register.csv).
+
+## Launch scope and future releases
+
+The launch keeps sourced services, contacts, officials, barangay profiles and statistics. Budget, legislative collections and the broad FAQ retain status pages for existing links, with `noindex` and no navigation or XML sitemap entries. Privacy, terms and accessibility describe current behavior.
+
+See [the per-page release TODOs](docs/release-todos/README.md) before proposing deferred features. Each TODO records a decision to evaluate, evidence requirements and release checks; none commits to implementation. Earlier page layouts are available in Git history at `76b04d0`.
+
+`tests/launch.spec.js` checks every exported page in English and Filipino with external requests unavailable, along with deferred routes and static policy/news content. Hosting HTTPS redirection remains a separate deployment settings check.

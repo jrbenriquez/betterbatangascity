@@ -114,7 +114,7 @@ test('homepage weather failures show retry guidance without a placeholder', asyn
   await expect(page.locator('.info-bar')).toHaveCount(0);
 });
 
-test('contact directory stays placeholder-free in both languages and JSON preserves literal placeholders', async ({
+test('contact directory and deferred ordinance page stay placeholder-free in both languages', async ({
   page,
 }) => {
   await prepare(page);
@@ -126,7 +126,14 @@ test('contact directory stays placeholder-free in both languages and JSON preser
     await expect(page.locator('main section:not(.page-header)').first()).toHaveId('city-contacts');
   }
   await page.goto('/legislative/ordinance-framework.html');
-  await expect(page.locator('#ordinance-table-body')).toContainText('<placeholder>');
+  for (const [lang, copy] of [
+    ['en', 'We have not published a verified ordinance register.'],
+    ['fil', 'Hindi pa kami naglalathala ng beripikadong talaan ng ordinansa.'],
+  ]) {
+    await page.evaluate((lang) => TranslationEngine.switchLanguage(lang), lang);
+    await expect(page.locator('main')).toContainText(copy);
+    await expect(page.locator('body')).not.toContainText('<placeholder>');
+  }
   expect(await page.locator('placeholder').count()).toBe(0);
 });
 

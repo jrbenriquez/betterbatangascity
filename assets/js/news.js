@@ -131,10 +131,7 @@
       help.textContent =
         window.TranslationEngine?.getTranslation('ui-news-help') ||
         'Published community announcements will appear here. For current advice, contact the responsible city office.';
-      const value = document.createElement('span');
-      value.className = 'template-placeholder';
-      value.textContent = '<placeholder>';
-      empty.append(title, help, value);
+      empty.append(title, help);
       grid.replaceChildren(empty);
       return;
     }
@@ -192,7 +189,9 @@
         if (xhr.status === 200) {
           try {
             var data = JSON.parse(xhr.responseText);
-            var articles = (data && data.news) || [];
+            var articles = ((data && data.news) || []).filter(
+              (article) => article.title && article.title !== '<placeholder>'
+            );
             renderHomeNews(articles);
             renderNewsPage(articles);
           } catch (e) {

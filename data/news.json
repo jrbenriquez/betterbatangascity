@@ -1,13 +1,1 @@
-{
-  "news": [
-    {
-      "id": "<placeholder>",
-      "title": "<placeholder>",
-      "date": "<placeholder>",
-      "category": "Announcement",
-      "badge": "info",
-      "summary": "<placeholder>",
-      "url": null
-    }
-  ]
-}
+{ "news": [] }
