@@ -72,6 +72,8 @@ const translations = {
     'contribute-welcome':
       'Help build, improve, and manage this site. Share your skills, suggest an idea, or help keep information up to date. Everyone is welcome — just let us know how you’d like to help.',
     'contribute-upkeep': 'Site Upkeep & Feedback',
+    'contribute-email-cta': 'Contribute by email',
+    'contribute-facebook-cta': 'Message us on our page',
     'redesign-unofficial': 'Unofficial community portal',
     'redesign-community-notice': 'Community notice',
     'redesign-quick-quiz': 'Quick quiz',
@@ -6431,7 +6433,7 @@ const translations = {
     'ui-pause': 'Pause updates',
     'ui-resume': 'Resume updates',
     'ui-social-title': 'Follow BetterBatangasCity on Facebook',
-    'ui-social-help': 'Visit our Facebook page for the latest community updates and announcements.',
+    'ui-social-help': 'Message us on our page for the latest community updates and announcements.',
     'ui-community-updates': 'Community updates',
     'ui-scroll-table': 'Scroll horizontally to read every column.',
     'ui-table-region': 'Scrollable information table',
@@ -6523,6 +6525,8 @@ const translations = {
     'contribute-welcome':
       'Tumulong sa pagbuo, pagpapahusay, at pangangasiwa ng site na ito. Ibahagi ang iyong kakayahan o ideya, o tumulong sa pag-update ng impormasyon. Bukas ito sa lahat — sabihin lang kung paano mo gustong tumulong.',
     'contribute-upkeep': 'Pangangalaga ng Site at Mungkahi',
+    'contribute-email-cta': 'Mag-ambag sa email',
+    'contribute-facebook-cta': 'Magmensahe sa aming page',
     'redesign-unofficial': 'Di-opisyal na portal ng komunidad',
     'redesign-community-notice': 'Pabatid sa komunidad',
     'redesign-quick-quiz': 'Maikling pagsusulit',
