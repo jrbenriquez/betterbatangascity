@@ -55,7 +55,7 @@ test('history, map and inline contribution work at phone width', async ({ page }
   await expect(contribute.getByRole('heading')).toHaveText('A better site, built together.');
   await expect(contribute.locator('.vol-popup-lead strong')).toHaveText('Batangueños');
   await expect(contribute.locator('[role="listitem"]')).toHaveCount(5);
-  await expect(contribute.getByRole('link', { name: 'I Want to Contribute' })).toHaveAttribute(
+  await expect(contribute.getByRole('link', { name: 'Contribute by email' })).toHaveAttribute(
     'href',
     'mailto:contribute@betterbatangascity.org'
   );
