@@ -25,7 +25,7 @@ test('simple contribution link stays visible and correctly spaced on desktop and
     );
     const actions = page.locator('#contribute .vol-popup-actions');
     const email = actions.locator('a[href^="mailto:"]');
-    const facebook = actions.getByRole('link', { name: 'Send us a message on our page' });
+    const facebook = actions.getByRole('link', { name: 'Message us on our page' });
     await expect(facebook).toHaveAttribute('href', 'https://www.facebook.com/betterbatangascity/');
     await expect(facebook).toHaveAttribute('target', '_blank');
     await expect(facebook).toHaveAttribute('rel', 'noopener noreferrer');
@@ -37,7 +37,7 @@ test('simple contribution link stays visible and correctly spaced on desktop and
         lang === 'en' ? 'Contribute by email' : 'Mag-ambag sa email'
       );
       await expect(buttons.nth(1)).toHaveText(
-        lang === 'en' ? 'Send us a message on our page' : 'Magpadala ng mensahe sa aming page'
+        lang === 'en' ? 'Message us on our page' : 'Magmensahe sa aming page'
       );
       const [first, second] = await Promise.all([
         buttons.nth(0).boundingBox(),
