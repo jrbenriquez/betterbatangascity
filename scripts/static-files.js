@@ -7,6 +7,7 @@ const folders = [
   'contact',
   'faq',
   'government',
+  'holidays',
   'legislative',
   'news',
   'privacy',

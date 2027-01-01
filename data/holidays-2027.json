@@ -1,0 +1,149 @@
+[
+  {
+    "date": "2027-01-01",
+    "name": "New Year’s Day",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-02-06",
+    "name": "Chinese New Year",
+    "type": "Special non-working day",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-02-25",
+    "name": "EDSA People Power Revolution Anniversary",
+    "type": "Special working day",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-03-25",
+    "name": "Maundy Thursday",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-03-26",
+    "name": "Good Friday",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-03-27",
+    "name": "Black Saturday",
+    "type": "Special non-working day",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-04-09",
+    "name": "Araw ng Kagitingan",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-05-01",
+    "name": "Labor Day",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-06-12",
+    "name": "Independence Day",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-07-23",
+    "name": "Mabini Day",
+    "type": "Special non-working day",
+    "scope": "Batangas province and its cities",
+    "source": "https://www.officialgazette.gov.ph/1984/07/20/proclamation-no-2367-s-1984"
+  },
+  {
+    "date": "2027-07-23",
+    "name": "Batangas City Foundation Day",
+    "type": "Special working holiday",
+    "scope": "Batangas City",
+    "source": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/89219"
+  },
+  {
+    "date": "2027-08-21",
+    "name": "Ninoy Aquino Day",
+    "type": "Special non-working day",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-08-30",
+    "name": "National Heroes Day",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-11-01",
+    "name": "All Saints’ Day",
+    "type": "Special non-working day",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-11-02",
+    "name": "All Souls’ Day",
+    "type": "Special non-working day",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-11-30",
+    "name": "Bonifacio Day",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-12-08",
+    "name": "Feast of the Immaculate Conception of Mary",
+    "type": "Special non-working day",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-12-24",
+    "name": "Christmas Eve",
+    "type": "Special non-working day",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-12-25",
+    "name": "Christmas Day",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-12-30",
+    "name": "Rizal Day",
+    "type": "Regular holiday",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  },
+  {
+    "date": "2027-12-31",
+    "name": "Last Day of the Year",
+    "type": "Special non-working day",
+    "scope": "National",
+    "source": "https://www.officialgazette.gov.ph/2026/09/08/proclamation-no-1427-s-2026"
+  }
+]
