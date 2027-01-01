@@ -5,6 +5,7 @@ const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const { renderOfficials } = require('./render-officials');
 const { renderBarangays } = require('./render-barangays');
+const { renderHolidays } = require('./render-holidays');
 const {
   renderServiceReview,
   renderServiceDirectory,
@@ -45,6 +46,7 @@ function renderHtml(source, relative) {
     (_, name, modifier) => {
       if (name === 'officials') return renderOfficials(modifier);
       if (name === 'barangays') return renderBarangays(modifier);
+      if (name === 'holidays') return renderHolidays(modifier);
       const serviceRenderers = {
         'service-review': renderServiceReview,
         'service-directory': renderServiceDirectory,
