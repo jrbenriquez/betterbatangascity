@@ -47,6 +47,9 @@
       date.dateTime = holiday.date;
       var name = element('h3', 'holiday-preview-name', holiday.name);
       var type = element('span', 'holiday-preview-type', holiday.type);
+      if (holiday.type.indexOf('Unverified') === 0) {
+        type.classList.add('holiday-preview-type--unverified');
+      }
       var scope = element('span', 'holiday-preview-scope', holiday.scope);
       card.append(date, name, type, scope);
       list.appendChild(card);

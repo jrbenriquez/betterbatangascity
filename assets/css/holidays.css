@@ -225,3 +225,12 @@
     scroll-snap-align: start;
   }
 }
+
+.holiday-badge--unverified {
+  background: #fff3d6;
+  color: #784900;
+}
+.holiday-preview-type--unverified {
+  color: #784900;
+  font-weight: 700;
+}

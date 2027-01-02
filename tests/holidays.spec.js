@@ -11,10 +11,13 @@ test('homepage shows the next three holidays and links to the complete sourced c
   await calendarAt(page, '2027-01-02T00:00:00+08:00');
   await expect(page.locator('.holiday-preview-card')).toHaveCount(3);
   await expect(page.locator('.holiday-preview-name')).toHaveText([
+    'Batangas City Fiesta (Santo Niño)',
     'Chinese New Year',
     'EDSA People Power Revolution Anniversary',
-    'Maundy Thursday',
   ]);
+  await expect(page.locator('.holiday-preview-card').first()).toContainText(
+    'Unverified — non-working status pending'
+  );
   await expect(page.locator('.holiday-table')).toHaveCount(0);
   await page.locator('.holiday-widget-link').click();
   await expect(page).toHaveURL(/\/holidays\/$/);
@@ -28,7 +31,13 @@ test('homepage shows the next three holidays and links to the complete sourced c
       source: row.querySelector('a').href,
     }))
   );
-  expect(rows).toEqual(holidays);
+  expect(rows).toEqual(
+    holidays.map(({ date, name, type, scope, source }) => ({ date, name, type, scope, source }))
+  );
+  const fiesta = page.locator('tr[data-holiday-date="2027-01-16"]');
+  await expect(fiesta).toContainText('Unverified — non-working status pending');
+  await expect(fiesta).toContainText('Batangas City only');
+  await expect(fiesta.getByRole('link')).toHaveText('2026 proclamation (reference only)');
 });
 test('uses Manila midnight and updates all preview cards after a holiday', async ({ page }) => {
   await calendarAt(page, '2027-02-05T16:00:00Z');
